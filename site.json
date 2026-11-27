@@ -1,0 +1,23 @@
+{
+  "title": "Simple, private apps for your phone",
+  "tagline": "Free Android apps that work on your device, with a step-by-step guide for each one.",
+  "developer": "Kitvara",
+  "baseUrl": "https://kitvarastudio.github.io/",
+  "supportEmail": "maximumunlimiteds@gmail.com",
+  "apps": [
+    "ocrscanner",
+    "qr-barcode-toolkit",
+    "photo-image-toolkit",
+    "applock",
+    "unit-converter",
+    "steady",
+    "taplock",
+    "text-toolkit",
+    "currency-converter",
+    "virtual-button"
+  ],
+  "hidden": [],
+  "languages": ["id","es","pt","fr","de","it","nl","tr","vi","th","ms","tl","hi","ar","ru","ja","ko","zh"],
+  "translations": {},
+  "strings": {}
+}
