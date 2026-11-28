@@ -45,3 +45,4 @@ A translation is `guides/<slug>/guide.<lang>.md` (for example `guide.id.md`), wi
 - No other companies' brand names except where the app itself shows them (for example "Google AdMob" in the privacy section).
 - No email addresses, keys or personal data. The support address lives in `site.json`.
 - Short sentences, plain words, second person ("Tap **Scan**").
+
