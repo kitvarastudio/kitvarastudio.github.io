@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T02:36:25.780Z",
+  "updated": "2026-11-28T03:26:28.678Z",
   "languages": [
     "en",
     "id",
@@ -728,7 +728,7 @@
       "package": "io.github.kitvara.fileconverter",
       "live": true,
       "play": "https://play.google.com/store/apps/details?id=io.github.kitvara.fileconverter&referrer=utm_source%3Down_apps%26utm_medium%3Dcross_promo%26utm_campaign%3Dfile-converter",
-      "icon": null,
+      "icon": "https://kitvarastudio.github.io/file-converter/shots/icon.png",
       "name": {
         "en": "FileConverter",
         "id": "FileConverter",
