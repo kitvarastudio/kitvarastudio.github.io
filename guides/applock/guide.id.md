@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Fungsi aplikasi
@@ -144,4 +144,4 @@ Tidak. Setelah Anda memulihkan cadangan, aplikasi akan meminta Anda membuat PIN,
 
 ## Privasi
 
-PIN, aplikasi terkunci, log keamanan, dan foto penyusup Anda tetap ada di perangkat dan tidak pernah diunggah. Versi gratis menampilkan iklan dari Google AdMob. Baca [kebijakan privasi](https://varian1.github.io/privacy.html) selengkapnya.
+PIN, aplikasi terkunci, log keamanan, dan foto penyusup Anda tetap ada di perangkat dan tidak pernah diunggah. Versi gratis menampilkan iklan dari Google AdMob. Baca [kebijakan privasi](https://kitvarastudio.github.io/privacy/applock.html) selengkapnya.

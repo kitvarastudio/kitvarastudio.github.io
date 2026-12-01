@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## Apa yang aplikasi ini lakukan
@@ -116,4 +116,4 @@ Tatal ke bahagian bawah dan ketik **Open-source licenses**. **Privacy policy** t
 
 ## Privasi
 
-Teks anda diproses pada telefon anda dan tidak pernah dimuat naik atau disimpan. Aplikasi ini mungkin memaparkan iklan daripada Google AdMob; jika undang-undang memerlukannya, anda akan ditanya pilihan anda terlebih dahulu dan boleh mengubahnya dengan **Ad privacy choices** pada skrin utama. Baca [dasar privasi](https://varian1.github.io/text-toolkit/privacy.html) yang penuh.
+Teks anda diproses pada telefon anda dan tidak pernah dimuat naik atau disimpan. Aplikasi ini mungkin memaparkan iklan daripada Google AdMob; jika undang-undang memerlukannya, anda akan ditanya pilihan anda terlebih dahulu dan boleh mengubahnya dengan **Ad privacy choices** pada skrin utama. Baca [dasar privasi](https://kitvarastudio.github.io/privacy/text-toolkit.html) yang penuh.

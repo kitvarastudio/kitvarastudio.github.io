@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## Cosa fa
@@ -134,4 +134,4 @@ Questo strumento richiede i servizi Google Play. Controlla di essere online e ch
 
 ## Privacy
 
-Le tue foto vengono elaborate sul dispositivo e non vengono mai caricate online. La versione gratuita mostra annunci di Google AdMob. Leggi l'[informativa sulla privacy](https://varian1.github.io/photoimagetoolkit/privacy.html) completa.
+Le tue foto vengono elaborate sul dispositivo e non vengono mai caricate online. La versione gratuita mostra annunci di Google AdMob. Leggi l'[informativa sulla privacy](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html) completa.

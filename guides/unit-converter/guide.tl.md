@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## Ano ang magagawa nito
@@ -111,4 +111,4 @@ Hindi. Mga unit ng sukat lang ang kino-convert ng app.
 
 ## Privacy
 
-Tumatakbo sa device mo ang mga conversion, at nasa telepono mo lang ang mga paborito at history mo. Ang libreng bersyon ay nagpapakita ng mga banner ad mula sa Google AdMob. Basahin ang buong [patakaran sa privacy](https://varian1.github.io/all-in-one-unit-converter/privacy.html).
+Tumatakbo sa device mo ang mga conversion, at nasa telepono mo lang ang mga paborito at history mo. Ang libreng bersyon ay nagpapakita ng mga banner ad mula sa Google AdMob. Basahin ang buong [patakaran sa privacy](https://kitvarastudio.github.io/privacy/unit-converter.html).

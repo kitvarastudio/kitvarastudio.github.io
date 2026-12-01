@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## 功能简介
@@ -138,4 +138,4 @@ Premium 是一次性付费,不是订阅。打开 **Settings**,点按 **See Premi
 
 ## 隐私
 
-你的文档绝不会被上传。免费版会显示来自 Google AdMob 的广告。完整内容请阅读[隐私政策](https://varian1.github.io/ocrscanner/privacy.html)。
+你的文档绝不会被上传。免费版会显示来自 Google AdMob 的广告。完整内容请阅读[隐私政策](https://kitvarastudio.github.io/privacy/ocrscanner.html)。

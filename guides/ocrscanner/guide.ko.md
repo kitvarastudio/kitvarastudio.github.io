@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## 기능 소개
@@ -138,4 +138,4 @@ Premium은 구독이 아닌 한 번의 결제입니다. **Settings**를 열고 *
 
 ## 개인정보 보호
 
-문서는 업로드되지 않습니다. 무료 버전에는 Google AdMob 광고가 표시됩니다. 전체 [개인정보 처리방침](https://varian1.github.io/ocrscanner/privacy.html)을 읽어 보세요.
+문서는 업로드되지 않습니다. 무료 버전에는 Google AdMob 광고가 표시됩니다. 전체 [개인정보 처리방침](https://kitvarastudio.github.io/privacy/ocrscanner.html)을 읽어 보세요.

@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## 앱 소개
@@ -111,4 +111,4 @@ History에는 복사한 결과만 저장됩니다. **Convert**에서 **Copy resu
 
 ## 개인정보
 
-변환은 기기에서 실행되며, 즐겨찾기와 기록은 휴대폰에만 저장됩니다. 무료 버전에는 Google AdMob의 배너 광고가 표시됩니다. 전체 내용은 [개인정보 처리방침](https://varian1.github.io/all-in-one-unit-converter/privacy.html)에서 확인하세요.
+변환은 기기에서 실행되며, 즐겨찾기와 기록은 휴대폰에만 저장됩니다. 무료 버전에는 Google AdMob의 배너 광고가 표시됩니다. 전체 내용은 [개인정보 처리방침](https://kitvarastudio.github.io/privacy/unit-converter.html)에서 확인하세요.

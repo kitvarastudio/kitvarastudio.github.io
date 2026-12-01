@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Ứng dụng làm được gì
@@ -138,4 +138,4 @@ Chụp lại ở nơi đủ sáng và để trang giấy phẳng, thử bộ l�
 
 ## Quyền riêng tư
 
-Tài liệu của bạn không bao giờ bị tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Đọc đầy đủ [chính sách quyền riêng tư](https://varian1.github.io/ocrscanner/privacy.html).
+Tài liệu của bạn không bao giờ bị tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Đọc đầy đủ [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/ocrscanner.html).

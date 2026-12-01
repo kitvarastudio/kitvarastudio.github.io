@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Fitur utama
@@ -138,4 +138,4 @@ Aplikasi ini dibuat untuk teks cetak. Tulisan tangan sering terbaca salah.
 
 ## Privasi
 
-Dokumen Anda tidak pernah diunggah. Versi gratis menampilkan iklan dari Google AdMob. Baca selengkapnya di [kebijakan privasi](https://varian1.github.io/ocrscanner/privacy.html).
+Dokumen Anda tidak pernah diunggah. Versi gratis menampilkan iklan dari Google AdMob. Baca selengkapnya di [kebijakan privasi](https://kitvarastudio.github.io/privacy/ocrscanner.html).

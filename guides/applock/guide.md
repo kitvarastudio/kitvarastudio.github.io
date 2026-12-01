@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.3.3
 updated: 2026-11-25
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## What it does
@@ -177,4 +177,4 @@ No. After you restore a backup, the app asks you to set a new PIN, pattern or pa
 
 ## Privacy
 
-Your PIN, your locked apps, the security log and intruder photos stay on your device and are never uploaded. The free version shows ads from Google AdMob; with Premium, AppLock only goes online for a purchase or restore you start. Read the full [privacy policy](https://varian1.github.io/privacy.html).
+Your PIN, your locked apps, the security log and intruder photos stay on your device and are never uploaded. The free version shows ads from Google AdMob; with Premium, AppLock only goes online for a purchase or restore you start. Read the full [privacy policy](https://kitvarastudio.github.io/privacy/applock.html).

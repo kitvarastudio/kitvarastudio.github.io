@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## 功能简介
@@ -129,4 +129,4 @@ Wi-Fi 密码会在保存码之前被移除。如果想保留密码，请在扫�
 
 ## 隐私
 
-所有码都在你的设备上读取，历史记录只保存在你的手机里。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://varian1.github.io/qr-barcode-toolkit/privacy.html)。
+所有码都在你的设备上读取，历史记录只保存在你的手机里。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html)。

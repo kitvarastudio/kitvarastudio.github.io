@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## What it does
@@ -134,4 +134,4 @@ Công cụ này cần Google Play services. Hãy kiểm tra xem bạn đã kết
 
 ## Privacy
 
-Ảnh của bạn được xử lý ngay trên thiết bị và không bao giờ bị tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Xem toàn bộ [chính sách quyền riêng tư](https://varian1.github.io/photoimagetoolkit/privacy.html).
+Ảnh của bạn được xử lý ngay trên thiết bị và không bao giờ bị tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Xem toàn bộ [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html).

@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## Wat de app doet
@@ -129,4 +129,4 @@ Ja. De app volgt het lichte of donkere thema van je telefoon.
 
 ## Privacy
 
-Codes worden op je toestel gelezen en je geschiedenis blijft op je telefoon. De gratis versie toont advertenties van Google AdMob. Lees het volledige [privacybeleid](https://varian1.github.io/qr-barcode-toolkit/privacy.html).
+Codes worden op je toestel gelezen en je geschiedenis blijft op je telefoon. De gratis versie toont advertenties van Google AdMob. Lees het volledige [privacybeleid](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html).

@@ -93,8 +93,9 @@
       var b = el('button', 'zoom');
       b.type = 'button';
       b.setAttribute('aria-label', img.alt);
-      img.parentNode.insertBefore(b, img);
-      b.appendChild(img);
+      var pic = img.parentNode.tagName === 'PICTURE' ? img.parentNode : img; /* keep the WebP <source> with its img */
+      pic.parentNode.insertBefore(b, pic);
+      b.appendChild(pic);
       b.addEventListener('click', function () { opener = b; big.src = img.currentSrc || img.src; big.alt = img.alt; if (img.alt) dlg.setAttribute('aria-label', img.alt); dlg.showModal(); });
     });
   })();

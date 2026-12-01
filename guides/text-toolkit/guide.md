@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-25
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## What it does
@@ -116,4 +116,4 @@ Scroll to the bottom and tap **Open-source licenses**. **Privacy policy** is nex
 
 ## Privacy
 
-Your text is processed on your phone and is never uploaded or saved. The app may show ads from Google AdMob; where the law requires it, you are asked for your choice first and can change it with **Ad privacy choices** on the main screen. Read the full [privacy policy](https://varian1.github.io/text-toolkit/privacy.html).
+Your text is processed on your phone and is never uploaded or saved. The app may show ads from Google AdMob; where the law requires it, you are asked for your choice first and can change it with **Ad privacy choices** on the main screen. Read the full [privacy policy](https://kitvarastudio.github.io/privacy/text-toolkit.html).

@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Was die App kann
@@ -138,4 +138,4 @@ Sie ist für gedruckten Text gemacht. Handschrift wird oft falsch gelesen.
 
 ## Datenschutz
 
-Ihre Dokumente werden nie hochgeladen. Die kostenlose Version zeigt Werbung von Google AdMob. Lesen Sie die vollständige [Datenschutzerklärung](https://varian1.github.io/ocrscanner/privacy.html).
+Ihre Dokumente werden nie hochgeladen. Die kostenlose Version zeigt Werbung von Google AdMob. Lesen Sie die vollständige [Datenschutzerklärung](https://kitvarastudio.github.io/privacy/ocrscanner.html).

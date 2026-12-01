@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Cosa fa
@@ -138,4 +138,4 @@ Rifai la foto con buona luce e la pagina ben piana, prova il filtro **Magic** o 
 
 ## Privacy
 
-I tuoi documenti non vengono mai caricati online. La versione gratuita mostra annunci di Google AdMob. Leggi l'[informativa sulla privacy](https://varian1.github.io/ocrscanner/privacy.html) completa.
+I tuoi documenti non vengono mai caricati online. La versione gratuita mostra annunci di Google AdMob. Leggi l'[informativa sulla privacy](https://kitvarastudio.github.io/privacy/ocrscanner.html) completa.

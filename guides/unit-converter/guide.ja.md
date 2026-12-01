@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## What it does
@@ -111,4 +111,4 @@ History に残るのは、コピーした結果だけです。**Convert** で **
 
 ## Privacy
 
-換算は端末の中で行われ、お気に入りと履歴はスマートフォンの中だけに残ります。無料版では Google AdMob のバナー広告が表示されます。詳しくは[プライバシーポリシー](https://varian1.github.io/all-in-one-unit-converter/privacy.html)をご覧ください。
+換算は端末の中で行われ、お気に入りと履歴はスマートフォンの中だけに残ります。無料版では Google AdMob のバナー広告が表示されます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/unit-converter.html)をご覧ください。

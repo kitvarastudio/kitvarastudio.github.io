@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T06:29:49.102Z",
+  "updated": "2026-12-01T19:31:08.158Z",
   "languages": [
     "en",
     "id",
@@ -866,8 +866,8 @@
     {
       "slug": "wifi-analyzer",
       "package": "io.github.varian1.wifitools",
-      "live": false,
-      "play": null,
+      "live": true,
+      "play": "https://play.google.com/store/apps/details?id=io.github.varian1.wifitools&referrer=utm_source%3Down_apps%26utm_medium%3Dcross_promo%26utm_campaign%3Dwifi-analyzer",
       "icon": "https://kitvarastudio.github.io/wifi-analyzer/shots/icon.png",
       "name": {
         "en": "Wi-Fi Tools",

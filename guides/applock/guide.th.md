@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## AppLock ทำอะไรได้บ้าง
@@ -144,4 +144,4 @@ Premium จ่ายครั้งเดียว ไม่ใช่แบบ�
 
 ## ความเป็นส่วนตัว
 
-PIN แอปที่ล็อก บันทึกความปลอดภัย และภาพผู้บุกรุกของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น และไม่ถูกอัปโหลด เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/privacy.html)ฉบับเต็ม
+PIN แอปที่ล็อก บันทึกความปลอดภัย และภาพผู้บุกรุกของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น และไม่ถูกอัปโหลด เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/applock.html)ฉบับเต็ม

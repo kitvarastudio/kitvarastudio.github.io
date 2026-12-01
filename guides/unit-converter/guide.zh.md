@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## 这款应用能做什么
@@ -111,4 +111,4 @@ History 只保存你复制过的结果。在 **Convert** 页面点按 **Copy res
 
 ## 隐私
 
-换算在你的设备上完成，收藏和历史记录只保存在你的手机里。免费版会显示来自 Google AdMob 的横幅广告。请阅读完整的[隐私政策](https://varian1.github.io/all-in-one-unit-converter/privacy.html)。
+换算在你的设备上完成，收藏和历史记录只保存在你的手机里。免费版会显示来自 Google AdMob 的横幅广告。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/unit-converter.html)。

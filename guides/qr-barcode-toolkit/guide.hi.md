@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## यह क्या करता है
@@ -129,4 +129,4 @@ QR, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, Codabar, ITF-14, PD
 
 ## गोपनीयता
 
-कोड आपके फ़ोन पर ही पढ़े जाते हैं, और आपका इतिहास आपके फ़ोन में ही रहता है। मुफ़्त संस्करण में Google AdMob के विज्ञापन दिखते हैं। पूरी [गोपनीयता नीति](https://varian1.github.io/qr-barcode-toolkit/privacy.html) पढ़ें।
+कोड आपके फ़ोन पर ही पढ़े जाते हैं, और आपका इतिहास आपके फ़ोन में ही रहता है। मुफ़्त संस्करण में Google AdMob के विज्ञापन दिखते हैं। पूरी [गोपनीयता नीति](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html) पढ़ें।

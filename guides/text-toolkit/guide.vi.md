@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## What it does
@@ -116,4 +116,4 @@ Cuộn xuống cuối và chạm **Open-source licenses**. **Privacy policy** n�
 
 ## Privacy
 
-Văn bản của bạn được xử lý ngay trên điện thoại và không bao giờ bị tải lên hay lưu lại. Ứng dụng có thể hiển thị quảng cáo từ Google AdMob. Ở nơi luật pháp yêu cầu, ứng dụng sẽ hỏi lựa chọn của bạn trước, và bạn có thể đổi bằng **Ad privacy choices** trên màn hình chính. Đọc toàn bộ [chính sách quyền riêng tư](https://varian1.github.io/text-toolkit/privacy.html).
+Văn bản của bạn được xử lý ngay trên điện thoại và không bao giờ bị tải lên hay lưu lại. Ứng dụng có thể hiển thị quảng cáo từ Google AdMob. Ở nơi luật pháp yêu cầu, ứng dụng sẽ hỏi lựa chọn của bạn trước, và bạn có thể đổi bằng **Ad privacy choices** trên màn hình chính. Đọc toàn bộ [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/text-toolkit.html).

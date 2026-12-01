@@ -6,7 +6,7 @@ project: virtual-button
 package: io.github.varian1.virtualbuttons
 version: 1.1.1
 updated: 2026-11-25
-privacy: https://varian1.github.io/virtual-buttons/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/virtual-button.html
 ---
 
 ## What it does
@@ -117,4 +117,4 @@ No. Virtual Buttons is for Android only.
 
 ## Privacy
 
-Virtual Buttons has no account and no server, and your settings and recordings stay on your phone. The microphone is used only if you turn on sound in recordings, and only while recording. The free version shows ads from Google AdMob, which may collect device identifiers, approximate location and usage data. Open **Premium & info** and tap **Privacy policy** to read the full policy, or **Ad privacy choices** to change your ad settings. You can also read the [privacy policy](https://varian1.github.io/virtual-buttons/privacy.html) online.
+Virtual Buttons has no account and no server, and your settings and recordings stay on your phone. The microphone is used only if you turn on sound in recordings, and only while recording. The free version shows ads from Google AdMob, which may collect device identifiers, approximate location and usage data. Open **Premium & info** and tap **Privacy policy** to read the full policy, or **Ad privacy choices** to change your ad settings. You can also read the [privacy policy](https://kitvarastudio.github.io/privacy/virtual-button.html) online.

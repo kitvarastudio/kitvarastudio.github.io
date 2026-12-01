@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## O que o app faz
@@ -144,4 +144,4 @@ Não. Depois de restaurar um backup, o app pede que você defina primeiro um nov
 
 ## Privacidade
 
-Seu PIN, seus apps bloqueados, o registro de segurança e as fotos de intrusos ficam no seu aparelho e nunca são enviados. A versão grátis mostra anúncios do Google AdMob. Leia a [política de privacidade](https://varian1.github.io/privacy.html) completa.
+Seu PIN, seus apps bloqueados, o registro de segurança e as fotos de intrusos ficam no seu aparelho e nunca são enviados. A versão grátis mostra anúncios do Google AdMob. Leia a [política de privacidade](https://kitvarastudio.github.io/privacy/applock.html) completa.

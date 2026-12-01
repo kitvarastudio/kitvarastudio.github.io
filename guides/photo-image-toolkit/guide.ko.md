@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## 이 앱은 이런 일을 해요
@@ -134,4 +134,4 @@ Android에서는 안 돼요. HEIC 사진을 열어 JPEG, PNG, WebP로 변환할 
 
 ## 개인정보
 
-사진은 기기에서 처리되며 업로드되지 않아요. 무료 버전에는 Google AdMob 광고가 표시돼요. 자세한 내용은 [개인정보처리방침](https://varian1.github.io/photoimagetoolkit/privacy.html)에서 확인해요.
+사진은 기기에서 처리되며 업로드되지 않아요. 무료 버전에는 Google AdMob 광고가 표시돼요. 자세한 내용은 [개인정보처리방침](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html)에서 확인해요.

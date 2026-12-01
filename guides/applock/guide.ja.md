@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## できること
@@ -144,4 +144,4 @@ Premiumは1回払いで、定期購入ではありません。**Settings** を�
 
 ## プライバシー
 
-PIN、ロックしたアプリ、セキュリティログ、侵入者の写真は端末内に保存され、アップロードされません。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://varian1.github.io/privacy.html)をご覧ください。
+PIN、ロックしたアプリ、セキュリティログ、侵入者の写真は端末内に保存され、アップロードされません。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/applock.html)をご覧ください。

@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## Ne işe yarar
@@ -129,4 +129,4 @@ Evet. Uygulama telefonunuzun açık veya koyu temasına uyar.
 
 ## Gizlilik
 
-Kodlar cihazınızda okunur ve geçmişiniz telefonunuzda kalır. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm [gizlilik politikasını](https://varian1.github.io/qr-barcode-toolkit/privacy.html) okuyun.
+Kodlar cihazınızda okunur ve geçmişiniz telefonunuzda kalır. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm [gizlilik politikasını](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html) okuyun.

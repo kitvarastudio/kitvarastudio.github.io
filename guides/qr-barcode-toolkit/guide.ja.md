@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## できること
@@ -129,4 +129,4 @@ Wi-Fi のパスワードは、コードを保存する前に取り除かれま�
 
 ## プライバシー
 
-コードは端末内で読み取られ、履歴はスマートフォンの中だけに保存されます。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://varian1.github.io/qr-barcode-toolkit/privacy.html)をご覧ください。
+コードは端末内で読み取られ、履歴はスマートフォンの中だけに保存されます。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html)をご覧ください。

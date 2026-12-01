@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Ano ang ginagawa nito
@@ -138,4 +138,4 @@ Ginawa ito para sa naka-print na text. Madalas na mali ang basa sa sulat-kamay.
 
 ## Privacy
 
-Hindi kailanman ina-upload ang mga dokumento mo. Ang libreng bersyon ay nagpapakita ng mga ad mula sa Google AdMob. Basahin ang buong [patakaran sa privacy](https://varian1.github.io/ocrscanner/privacy.html).
+Hindi kailanman ina-upload ang mga dokumento mo. Ang libreng bersyon ay nagpapakita ng mga ad mula sa Google AdMob. Basahin ang buong [patakaran sa privacy](https://kitvarastudio.github.io/privacy/ocrscanner.html).

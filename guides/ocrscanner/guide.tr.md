@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Ne işe yarar
@@ -138,4 +138,4 @@ Basılı metin için yapılmıştır. El yazısı çoğu zaman yanlış okunur.
 
 ## Gizlilik
 
-Belgelerin hiçbir zaman yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tam [gizlilik politikasını](https://varian1.github.io/ocrscanner/privacy.html) oku.
+Belgelerin hiçbir zaman yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tam [gizlilik politikasını](https://kitvarastudio.github.io/privacy/ocrscanner.html) oku.

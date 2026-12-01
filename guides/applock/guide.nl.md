@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Wat de app doet
@@ -144,4 +144,4 @@ Nee. Nadat u een back-up hebt hersteld, vraagt de app u eerst een nieuwe pincode
 
 ## Privacy
 
-Uw pincode, uw vergrendelde apps, het beveiligingslogboek en de foto's van indringers blijven op uw apparaat en worden nooit geüpload. De gratis versie toont advertenties van Google AdMob. Lees het volledige [privacybeleid](https://varian1.github.io/privacy.html).
+Uw pincode, uw vergrendelde apps, het beveiligingslogboek en de foto's van indringers blijven op uw apparaat en worden nooit geüpload. De gratis versie toont advertenties van Google AdMob. Lees het volledige [privacybeleid](https://kitvarastudio.github.io/privacy/applock.html).

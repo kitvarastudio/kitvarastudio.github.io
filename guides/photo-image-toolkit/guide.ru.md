@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## Что умеет приложение
@@ -134,4 +134,4 @@ Premium — это разовый платёж, а не подписка. Наж
 
 ## Конфиденциальность
 
-Ваши фото обрабатываются на устройстве и никуда не загружаются. В бесплатной версии показывается реклама от Google AdMob. Полный текст читайте в [политике конфиденциальности](https://varian1.github.io/photoimagetoolkit/privacy.html).
+Ваши фото обрабатываются на устройстве и никуда не загружаются. В бесплатной версии показывается реклама от Google AdMob. Полный текст читайте в [политике конфиденциальности](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html).

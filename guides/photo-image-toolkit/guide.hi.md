@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## यह क्या करता है
@@ -134,4 +134,4 @@ Android पर नहीं। आप HEIC फोटो खोलकर उन�
 
 ## प्राइवेसी
 
-आपकी फोटो आपके डिवाइस पर ही प्रोसेस होती हैं और कभी अपलोड नहीं की जातीं। मुफ़्त वर्शन में Google AdMob के विज्ञापन दिखते हैं। पूरी [प्राइवेसी पॉलिसी](https://varian1.github.io/photoimagetoolkit/privacy.html) पढ़ें।
+आपकी फोटो आपके डिवाइस पर ही प्रोसेस होती हैं और कभी अपलोड नहीं की जातीं। मुफ़्त वर्शन में Google AdMob के विज्ञापन दिखते हैं। पूरी [प्राइवेसी पॉलिसी](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html) पढ़ें।

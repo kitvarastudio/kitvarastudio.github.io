@@ -6,7 +6,7 @@ project: file-converter
 package: io.github.kitvara.fileconverter
 version: 1.0.1
 updated: 2026-11-28
-privacy: https://varian1.github.io/file-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/file-converter.html
 ---
 
 ## What it does
@@ -73,4 +73,4 @@ The app is free and shows a banner ad. Where the law asks for it, you choose whe
 
 ## Privacy
 
-Your images and audio stay on your device and are never shared. The banner ad comes from Google AdMob, which may collect device identifiers, approximate location and app interactions. Read the [privacy policy](https://varian1.github.io/file-converter/privacy.html).
+Your images and audio stay on your device and are never shared. The banner ad comes from Google AdMob, which may collect device identifiers, approximate location and app interactions. Read the [privacy policy](https://kitvarastudio.github.io/privacy/file-converter.html).

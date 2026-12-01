@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Ne işe yarar
@@ -144,4 +144,4 @@ Hayır. Bir yedeği geri yükledikten sonra uygulama önce senden yeni bir PIN, 
 
 ## Gizlilik
 
-PIN'in, kilitli uygulamaların, güvenlik kaydı ve davetsiz misafir fotoğrafları cihazında kalır, hiçbir yere yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm [gizlilik politikasını](https://varian1.github.io/privacy.html) oku.
+PIN'in, kilitli uygulamaların, güvenlik kaydı ve davetsiz misafir fotoğrafları cihazında kalır, hiçbir yere yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm [gizlilik politikasını](https://kitvarastudio.github.io/privacy/applock.html) oku.

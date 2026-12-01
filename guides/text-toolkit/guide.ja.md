@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## What it does
@@ -116,4 +116,4 @@ Clean、Lines、Reverse、Encode、Format は1つの結果カードを共有し�
 
 ## Privacy
 
-テキストは端末の中で処理され、アップロードも保存もされません。アプリには Google AdMob の広告が表示されることがあります。法律で必要な場合は、最初に選択を求められ、あとからメイン画面の **Ad privacy choices** で変更できます。詳しくは[プライバシーポリシー](https://varian1.github.io/text-toolkit/privacy.html)をご覧ください。
+テキストは端末の中で処理され、アップロードも保存もされません。アプリには Google AdMob の広告が表示されることがあります。法律で必要な場合は、最初に選択を求められ、あとからメイン画面の **Ad privacy choices** で変更できます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/text-toolkit.html)をご覧ください。

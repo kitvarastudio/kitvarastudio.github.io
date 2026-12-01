@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## แอปนี้ทำอะไรได้
@@ -111,4 +111,4 @@ History เก็บเฉพาะผลลัพธ์ที่คุณคั
 
 ## ความเป็นส่วนตัว
 
-การแปลงค่าทำงานในเครื่องของคุณ รายการโปรดและประวัติเก็บอยู่ในโทรศัพท์ของคุณ เวอร์ชันฟรีแสดงแบนเนอร์โฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/all-in-one-unit-converter/privacy.html)ฉบับเต็มได้ที่นี่
+การแปลงค่าทำงานในเครื่องของคุณ รายการโปรดและประวัติเก็บอยู่ในโทรศัพท์ของคุณ เวอร์ชันฟรีแสดงแบนเนอร์โฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/unit-converter.html)ฉบับเต็มได้ที่นี่

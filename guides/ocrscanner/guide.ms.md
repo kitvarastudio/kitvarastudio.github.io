@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## Fungsi apl ini
@@ -138,4 +138,4 @@ Ia dibuat untuk teks bercetak. Tulisan tangan sering dibaca dengan salah.
 
 ## Privasi
 
-Dokumen anda tidak pernah dimuat naik. Versi percuma memaparkan iklan daripada Google AdMob. Baca [dasar privasi](https://varian1.github.io/ocrscanner/privacy.html) yang penuh.
+Dokumen anda tidak pernah dimuat naik. Versi percuma memaparkan iklan daripada Google AdMob. Baca [dasar privasi](https://kitvarastudio.github.io/privacy/ocrscanner.html) yang penuh.

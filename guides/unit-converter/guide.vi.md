@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## Ứng dụng làm được gì
@@ -111,4 +111,4 @@ Không. Ứng dụng chỉ đổi các đơn vị đo lường.
 
 ## Quyền riêng tư
 
-Mọi phép đổi chạy trên thiết bị của bạn, còn mục yêu thích và lịch sử chỉ nằm trên điện thoại. Bản miễn phí hiển thị quảng cáo banner từ Google AdMob. Đọc đầy đủ [chính sách quyền riêng tư](https://varian1.github.io/all-in-one-unit-converter/privacy.html).
+Mọi phép đổi chạy trên thiết bị của bạn, còn mục yêu thích và lịch sử chỉ nằm trên điện thoại. Bản miễn phí hiển thị quảng cáo banner từ Google AdMob. Đọc đầy đủ [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/unit-converter.html).

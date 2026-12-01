@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## What it does
@@ -111,4 +111,4 @@ Tidak. Aplikasi ini hanya mengubah satuan ukuran.
 
 ## Privacy
 
-Konversi berjalan di perangkat Anda, dan favorit serta riwayat tetap tersimpan di ponsel. Versi gratis menampilkan iklan banner dari Google AdMob. Baca [kebijakan privasi](https://varian1.github.io/all-in-one-unit-converter/privacy.html) selengkapnya.
+Konversi berjalan di perangkat Anda, dan favorit serta riwayat tetap tersimpan di ponsel. Versi gratis menampilkan iklan banner dari Google AdMob. Baca [kebijakan privasi](https://kitvarastudio.github.io/privacy/unit-converter.html) selengkapnya.

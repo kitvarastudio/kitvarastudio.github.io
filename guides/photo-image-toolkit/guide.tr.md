@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## Ne işe yarar?
@@ -134,4 +134,4 @@ Bu araç Google Play hizmetlerine ihtiyaç duyar. Çevrimiçi olduğunuzdan ve t
 
 ## Gizlilik
 
-Fotoğraflarınız cihazınızda işlenir ve hiçbir yere yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm ayrıntılar için [gizlilik politikasını](https://varian1.github.io/photoimagetoolkit/privacy.html) okuyun.
+Fotoğraflarınız cihazınızda işlenir ve hiçbir yere yüklenmez. Ücretsiz sürüm Google AdMob reklamları gösterir. Tüm ayrıntılar için [gizlilik politikasını](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html) okuyun.

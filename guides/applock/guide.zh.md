@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## What it does
@@ -144,4 +144,4 @@ Premium 是一次性付费，不是订阅。打开 **Settings**，点按 **Unloc
 
 ## Privacy
 
-你的 PIN、已锁应用、安全日志和入侵者照片都保存在你的设备上，不会上传。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://varian1.github.io/privacy.html)。
+你的 PIN、已锁应用、安全日志和入侵者照片都保存在你的设备上，不会上传。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/applock.html)。

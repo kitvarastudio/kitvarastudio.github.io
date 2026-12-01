@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## แอปนี้ทำอะไรได้
@@ -138,4 +138,4 @@ Premium เป็นการจ่ายครั้งเดียว ไม�
 
 ## ความเป็นส่วนตัว
 
-เอกสารของคุณไม่ถูกอัปโหลดเลย เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/ocrscanner/privacy.html)ฉบับเต็มได้ที่ลิงก์นี้
+เอกสารของคุณไม่ถูกอัปโหลดเลย เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/ocrscanner.html)ฉบับเต็มได้ที่ลิงก์นี้

@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## Ne işe yarar
@@ -116,4 +116,4 @@ En alta kaydırın ve **Open-source licenses**'a dokunun. **Privacy policy** onu
 
 ## Gizlilik
 
-Metniniz telefonunuzda işlenir; hiçbir zaman yüklenmez veya kaydedilmez. Uygulama Google AdMob reklamları gösterebilir; yasanın gerektirdiği yerlerde önce tercihiniz sorulur ve bunu ana ekrandaki **Ad privacy choices** ile değiştirebilirsiniz. Tam [gizlilik politikasını](https://varian1.github.io/text-toolkit/privacy.html) okuyun.
+Metniniz telefonunuzda işlenir; hiçbir zaman yüklenmez veya kaydedilmez. Uygulama Google AdMob reklamları gösterebilir; yasanın gerektirdiği yerlerde önce tercihiniz sorulur ve bunu ana ekrandaki **Ad privacy choices** ile değiştirebilirsiniz. Tam [gizlilik politikasını](https://kitvarastudio.github.io/privacy/text-toolkit.html) okuyun.

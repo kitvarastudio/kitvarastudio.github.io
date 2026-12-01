@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## What it does
@@ -111,4 +111,4 @@ Hayır. Uygulama yalnızca ölçü birimlerini çevirir.
 
 ## Privacy
 
-Çeviriler cihazınızda yapılır; favorileriniz ve geçmişiniz telefonunuzda kalır. Ücretsiz sürüm, Google AdMob'dan banner reklamlar gösterir. Tam [gizlilik politikasını](https://varian1.github.io/all-in-one-unit-converter/privacy.html) okuyun.
+Çeviriler cihazınızda yapılır; favorileriniz ve geçmişiniz telefonunuzda kalır. Ücretsiz sürüm, Google AdMob'dan banner reklamlar gösterir. Tam [gizlilik politikasını](https://kitvarastudio.github.io/privacy/unit-converter.html) okuyun.

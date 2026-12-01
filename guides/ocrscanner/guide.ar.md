@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -138,4 +138,4 @@ Premium دفعة واحدة وليس اشتراكًا. افتح **Settings** و�
 
 ## الخصوصية
 
-لا تُرفع مستنداتك أبدًا. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://varian1.github.io/ocrscanner/privacy.html) كاملة.
+لا تُرفع مستنداتك أبدًا. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/ocrscanner.html) كاملة.

@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## Что умеет приложение
@@ -111,4 +111,4 @@ Premium оплачивается один раз, это не подписка. 
 
 ## Конфиденциальность
 
-Расчёты выполняются на вашем устройстве, а избранное и история хранятся на телефоне. В бесплатной версии показываются баннеры Google AdMob. Полный текст: [политика конфиденциальности](https://varian1.github.io/all-in-one-unit-converter/privacy.html).
+Расчёты выполняются на вашем устройстве, а избранное и история хранятся на телефоне. В бесплатной версии показываются баннеры Google AdMob. Полный текст: [политика конфиденциальности](https://kitvarastudio.github.io/privacy/unit-converter.html).

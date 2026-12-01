@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## यह क्या करता है
@@ -111,4 +111,4 @@ History में सिर्फ़ वे नतीजे रहते है�
 
 ## गोपनीयता
 
-रूपांतरण आपके फ़ोन पर होते हैं, और आपके पसंदीदा और हिस्ट्री आपके फ़ोन में ही रहते हैं। मुफ़्त वर्शन में Google AdMob के बैनर विज्ञापन दिखते हैं। पूरी [गोपनीयता नीति](https://varian1.github.io/all-in-one-unit-converter/privacy.html) पढ़ें।
+रूपांतरण आपके फ़ोन पर होते हैं, और आपके पसंदीदा और हिस्ट्री आपके फ़ोन में ही रहते हैं। मुफ़्त वर्शन में Google AdMob के बैनर विज्ञापन दिखते हैं। पूरी [गोपनीयता नीति](https://kitvarastudio.github.io/privacy/unit-converter.html) पढ़ें।

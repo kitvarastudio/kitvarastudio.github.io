@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Apa yang dilakukannya
@@ -144,4 +144,4 @@ Tidak. Selepas anda memulihkan sandaran, aplikasi meminta anda menetapkan PIN, c
 
 ## Privasi
 
-PIN anda, aplikasi yang dikunci, log keselamatan dan foto penceroboh kekal dalam peranti anda dan tidak pernah dimuat naik. Versi percuma menunjukkan iklan daripada Google AdMob. Baca [dasar privasi](https://varian1.github.io/privacy.html) yang lengkap.
+PIN anda, aplikasi yang dikunci, log keselamatan dan foto penceroboh kekal dalam peranti anda dan tidak pernah dimuat naik. Versi percuma menunjukkan iklan daripada Google AdMob. Baca [dasar privasi](https://kitvarastudio.github.io/privacy/applock.html) yang lengkap.

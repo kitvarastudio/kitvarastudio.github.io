@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## What it does
@@ -144,4 +144,4 @@ Không. Sau khi bạn khôi phục bản sao lưu, ứng dụng sẽ yêu cầu 
 
 ## Privacy
 
-PIN, các ứng dụng bị khóa, nhật ký bảo mật và ảnh người lạ nằm trên thiết bị của bạn và không bao giờ được tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Đọc [chính sách quyền riêng tư](https://varian1.github.io/privacy.html) đầy đủ.
+PIN, các ứng dụng bị khóa, nhật ký bảo mật và ảnh người lạ nằm trên thiết bị của bạn và không bao giờ được tải lên. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Đọc [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/applock.html) đầy đủ.

@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## 功能简介
@@ -134,4 +134,4 @@ Premium 是一次性付费,不是订阅。点按主屏幕上的 **★ Go Premium
 
 ## 隐私
 
-你的照片只在设备上处理,不会上传。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://varian1.github.io/photoimagetoolkit/privacy.html)。
+你的照片只在设备上处理,不会上传。免费版会显示来自 Google AdMob 的广告。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html)。

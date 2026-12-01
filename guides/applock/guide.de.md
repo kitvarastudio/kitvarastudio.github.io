@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Was die App kann
@@ -144,4 +144,4 @@ Nein. Nachdem Sie ein Backup wiederhergestellt haben, bittet die App Sie zuerst,
 
 ## Datenschutz
 
-Ihre PIN, Ihre gesperrten Apps, das Sicherheitsprotokoll und die Eindringling-Fotos bleiben auf Ihrem Gerät und werden nie hochgeladen. Die kostenlose Version zeigt Werbung von Google AdMob. Lesen Sie die vollständige [Datenschutzerklärung](https://varian1.github.io/privacy.html).
+Ihre PIN, Ihre gesperrten Apps, das Sicherheitsprotokoll und die Eindringling-Fotos bleiben auf Ihrem Gerät und werden nie hochgeladen. Die kostenlose Version zeigt Werbung von Google AdMob. Lesen Sie die vollständige [Datenschutzerklärung](https://kitvarastudio.github.io/privacy/applock.html).

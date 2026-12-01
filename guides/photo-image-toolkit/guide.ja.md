@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## できること
@@ -134,4 +134,4 @@ Android ではできません。HEIC の写真を開いて、JPEG、PNG、WebP �
 
 ## プライバシー
 
-写真は端末内で処理され、アップロードされません。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://varian1.github.io/photoimagetoolkit/privacy.html)をご覧ください。
+写真は端末内で処理され、アップロードされません。無料版では Google AdMob の広告が表示されます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html)をご覧ください。

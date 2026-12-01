@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -134,4 +134,4 @@ Premium دفعة واحدة وليس اشتراكًا. اضغط **★ Go Premium
 
 ## الخصوصية
 
-تُعالَج صورك على جهازك ولا تُرفع إلى أي مكان. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://varian1.github.io/photoimagetoolkit/privacy.html) كاملة.
+تُعالَج صورك على جهازك ولا تُرفع إلى أي مكان. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html) كاملة.

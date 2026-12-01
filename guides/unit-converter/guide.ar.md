@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -111,4 +111,4 @@ privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
 
 ## الخصوصية
 
-تعمل التحويلات على جهازك، وتبقى مفضلتك وسجلّك على هاتفك. تعرض النسخة المجانية إعلانات بانر من Google AdMob. اقرأ [سياسة الخصوصية](https://varian1.github.io/all-in-one-unit-converter/privacy.html) كاملة.
+تعمل التحويلات على جهازك، وتبقى مفضلتك وسجلّك على هاتفك. تعرض النسخة المجانية إعلانات بانر من Google AdMob. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/unit-converter.html) كاملة.

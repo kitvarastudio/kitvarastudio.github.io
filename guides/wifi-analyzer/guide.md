@@ -6,7 +6,7 @@ project: wifi-analyzer
 package: io.github.varian1.wifitools
 version: 1.0
 updated: 2026-11-25
-privacy: https://varian1.github.io/wifitools/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/wifi-analyzer.html
 ---
 
 ## What it does
@@ -94,4 +94,4 @@ Yes. You can pick a dark or light theme in Settings. The app comes in 14 languag
 
 ## Privacy
 
-Wi-Fi scan results, LAN scan results and heat maps stay on your phone. Internet speed test results, including your IP address, are published by Measurement Lab, and the free version shows ads from Google AdMob. Read the [privacy policy](https://varian1.github.io/wifitools/privacy.html).
+Wi-Fi scan results, LAN scan results and heat maps stay on your phone. Internet speed test results, including your IP address, are published by Measurement Lab, and the free version shows ads from Google AdMob. Read the [privacy policy](https://kitvarastudio.github.io/privacy/wifi-analyzer.html).

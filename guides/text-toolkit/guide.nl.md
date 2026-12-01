@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## Wat de app doet
@@ -116,4 +116,4 @@ Scrol helemaal naar beneden en tik op **Open-source licenses**. **Privacy policy
 
 ## Privacy
 
-Je tekst wordt op je telefoon verwerkt en nooit geüpload of opgeslagen. De app kan advertenties van Google AdMob tonen; waar de wet dat vereist, wordt je eerst om je keuze gevraagd en kun je die wijzigen met **Ad privacy choices** op het hoofdscherm. Lees het volledige [privacybeleid](https://varian1.github.io/text-toolkit/privacy.html).
+Je tekst wordt op je telefoon verwerkt en nooit geüpload of opgeslagen. De app kan advertenties van Google AdMob tonen; waar de wet dat vereist, wordt je eerst om je keuze gevraagd en kun je die wijzigen met **Ad privacy choices** op het hoofdscherm. Lees het volledige [privacybeleid](https://kitvarastudio.github.io/privacy/text-toolkit.html).

@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Ce que fait l'appli
@@ -144,4 +144,4 @@ Non. Après la restauration d'une sauvegarde, l'appli vous demande d'abord de d�
 
 ## Confidentialité
 
-Votre PIN, vos applis verrouillées, le journal de sécurité et les photos d'intrus restent sur votre appareil et ne sont jamais envoyés. La version gratuite affiche des publicités de Google AdMob. Lisez la [politique de confidentialité](https://varian1.github.io/privacy.html) complète.
+Votre PIN, vos applis verrouillées, le journal de sécurité et les photos d'intrus restent sur votre appareil et ne sont jamais envoyés. La version gratuite affiche des publicités de Google AdMob. Lisez la [politique de confidentialité](https://kitvarastudio.github.io/privacy/applock.html) complète.

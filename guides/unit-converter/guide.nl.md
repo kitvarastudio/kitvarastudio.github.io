@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2
 updated: 2026-11-17
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## Wat de app doet
@@ -111,4 +111,4 @@ Nee. De app rekent alleen meeteenheden om.
 
 ## Privacy
 
-Omrekeningen worden op je toestel uitgevoerd en je favorieten en geschiedenis blijven op je telefoon. De gratis versie toont banneradvertenties van Google AdMob. Lees het volledige [privacybeleid](https://varian1.github.io/all-in-one-unit-converter/privacy.html).
+Omrekeningen worden op je toestel uitgevoerd en je favorieten en geschiedenis blijven op je telefoon. De gratis versie toont banneradvertenties van Google AdMob. Lees het volledige [privacybeleid](https://kitvarastudio.github.io/privacy/unit-converter.html).

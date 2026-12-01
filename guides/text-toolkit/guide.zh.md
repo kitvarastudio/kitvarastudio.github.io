@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## 功能简介
@@ -116,4 +116,4 @@ Clean、Lines、Reverse、Encode 和 Format 共用一张结果卡片，切换工
 
 ## 隐私
 
-你的文字只在手机上处理，不会被上传或保存。应用可能显示来自 Google AdMob 的广告；在法律要求的地区，应用会先询问你的选择，你之后可以在主界面通过 **Ad privacy choices** 更改。请阅读完整的[隐私政策](https://varian1.github.io/text-toolkit/privacy.html)。
+你的文字只在手机上处理，不会被上传或保存。应用可能显示来自 Google AdMob 的广告；在法律要求的地区，应用会先询问你的选择，你之后可以在主界面通过 **Ad privacy choices** 更改。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/text-toolkit.html)。

@@ -6,7 +6,7 @@ project: all-in-one-unit-converter
 package: io.github.varian1.unitconverter
 version: 1.2.3
 updated: 2026-11-25
-privacy: https://varian1.github.io/all-in-one-unit-converter/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/unit-converter.html
 ---
 
 ## What it does
@@ -115,4 +115,4 @@ No. The app converts measurement units only.
 
 ## Privacy
 
-Conversions run on your device, and your favorites and history stay on your phone. The free version shows banner ads from Google AdMob. Read the full [privacy policy](https://varian1.github.io/all-in-one-unit-converter/privacy.html).
+Conversions run on your device, and your favorites and history stay on your phone. The free version shows banner ads from Google AdMob. Read the full [privacy policy](https://kitvarastudio.github.io/privacy/unit-converter.html).

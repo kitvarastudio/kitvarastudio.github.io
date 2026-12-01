@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -116,4 +116,4 @@ Text Toolkit شاشة واحدة تضم تسع أدوات للنصوص. اكتب
 
 ## الخصوصية
 
-تُعالج نصوصك على هاتفك ولا تُرفع ولا تُحفظ أبدًا. قد يعرض التطبيق إعلانات من Google AdMob. وحيثما يشترط القانون، يُطلب رأيك أولًا، ويمكنك تغيير اختيارك من **Ad privacy choices** في الشاشة الرئيسية. اقرأ [سياسة الخصوصية](https://varian1.github.io/text-toolkit/privacy.html) كاملة.
+تُعالج نصوصك على هاتفك ولا تُرفع ولا تُحفظ أبدًا. قد يعرض التطبيق إعلانات من Google AdMob. وحيثما يشترط القانون، يُطلب رأيك أولًا، ويمكنك تغيير اختيارك من **Ad privacy choices** في الشاشة الرئيسية. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/text-toolkit.html) كاملة.

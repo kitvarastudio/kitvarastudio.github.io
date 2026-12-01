@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## What it does
@@ -129,4 +129,4 @@ QR, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, Codabar, ITF-14, PD
 
 ## Privacy
 
-อ่านโค้ดในเครื่องของคุณ และประวัติอยู่ในโทรศัพท์ของคุณเท่านั้น เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/qr-barcode-toolkit/privacy.html)ฉบับเต็มได้ที่นี่
+อ่านโค้ดในเครื่องของคุณ และประวัติอยู่ในโทรศัพท์ของคุณเท่านั้น เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html)ฉบับเต็มได้ที่นี่

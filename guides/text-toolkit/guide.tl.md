@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## Ano ang magagawa nito
@@ -116,4 +116,4 @@ Mag-scroll sa pinakaibaba at i-tap ang **Open-source licenses**. Katabi nito ang
 
 ## Privacy
 
-Pino-proseso ang teksto mo sa telepono mo at hindi ito ina-upload o sine-save. Maaaring magpakita ang app ng mga ad mula sa Google AdMob; kung hinihingi ng batas, tatanungin ka muna sa pipiliin mo at mababago mo ito gamit ang **Ad privacy choices** sa pangunahing screen. Basahin ang buong [privacy policy](https://varian1.github.io/text-toolkit/privacy.html).
+Pino-proseso ang teksto mo sa telepono mo at hindi ito ina-upload o sine-save. Maaaring magpakita ang app ng mga ad mula sa Google AdMob; kung hinihingi ng batas, tatanungin ka muna sa pipiliin mo at mababago mo ito gamit ang **Ad privacy choices** sa pangunahing screen. Basahin ang buong [privacy policy](https://kitvarastudio.github.io/privacy/text-toolkit.html).

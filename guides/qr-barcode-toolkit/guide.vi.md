@@ -6,7 +6,7 @@ project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/qr-barcode-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
 ## Ứng dụng làm được gì
@@ -129,4 +129,4 @@ Có. Ứng dụng theo giao diện sáng hoặc tối của điện thoại bạ
 
 ## Quyền riêng tư
 
-Mã được đọc ngay trên máy bạn, và lịch sử chỉ nằm trên điện thoại của bạn. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Xem đầy đủ [chính sách quyền riêng tư](https://varian1.github.io/qr-barcode-toolkit/privacy.html).
+Mã được đọc ngay trên máy bạn, và lịch sử chỉ nằm trên điện thoại của bạn. Bản miễn phí hiển thị quảng cáo từ Google AdMob. Xem đầy đủ [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html).

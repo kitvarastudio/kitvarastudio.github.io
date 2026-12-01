@@ -6,7 +6,7 @@ project: photo-image-toolkit
 package: io.github.varian1.photoimagetoolkit
 version: 1.0.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/photoimagetoolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/photo-image-toolkit.html
 ---
 
 ## What it does
@@ -134,4 +134,4 @@ Premium จ่ายครั้งเดียว ไม่ใช่การ�
 
 ## Privacy
 
-รูปของคุณถูกประมวลผลบนเครื่องและไม่ถูกอัปโหลด เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/photoimagetoolkit/privacy.html)ฉบับเต็มได้ที่นี่
+รูปของคุณถูกประมวลผลบนเครื่องและไม่ถูกอัปโหลด เวอร์ชันฟรีแสดงโฆษณาจาก Google AdMob อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/photo-image-toolkit.html)ฉบับเต็มได้ที่นี่

@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## यह क्या करता है
@@ -116,4 +116,4 @@ Clean, Lines, Reverse, Encode और Format एक ही नतीजे वा
 
 ## गोपनीयता
 
-आपका टेक्स्ट आपके फ़ोन पर ही प्रोसेस होता है और कभी अपलोड या सेव नहीं होता। ऐप Google AdMob के विज्ञापन दिखा सकता है; जहाँ कानून ज़रूरी करता है, वहाँ पहले आपसे आपकी पसंद पूछी जाती है, और आप उसे मुख्य स्क्रीन पर **Ad privacy choices** से बदल सकते हैं। पूरी [गोपनीयता नीति](https://varian1.github.io/text-toolkit/privacy.html) पढ़ें।
+आपका टेक्स्ट आपके फ़ोन पर ही प्रोसेस होता है और कभी अपलोड या सेव नहीं होता। ऐप Google AdMob के विज्ञापन दिखा सकता है; जहाँ कानून ज़रूरी करता है, वहाँ पहले आपसे आपकी पसंद पूछी जाती है, और आप उसे मुख्य स्क्रीन पर **Ad privacy choices** से बदल सकते हैं। पूरी [गोपनीयता नीति](https://kitvarastudio.github.io/privacy/text-toolkit.html) पढ़ें।

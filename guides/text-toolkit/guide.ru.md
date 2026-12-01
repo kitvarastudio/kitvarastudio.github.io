@@ -6,7 +6,7 @@ project: text-toolkit
 package: io.github.varian1.texttoolkit
 version: 1.0
 updated: 2026-11-18
-privacy: https://varian1.github.io/text-toolkit/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/text-toolkit.html
 ---
 
 ## Что умеет приложение
@@ -116,4 +116,4 @@ Clean, Lines, Reverse, Encode и Format используют одну общую
 
 ## Конфиденциальность
 
-Ваш текст обрабатывается на телефоне, никуда не отправляется и не сохраняется. Приложение может показывать рекламу Google AdMob. Там, где этого требует закон, сначала у вас спросят согласие, а изменить выбор можно через **Ad privacy choices** на главном экране. Полный текст — в [политике конфиденциальности](https://varian1.github.io/text-toolkit/privacy.html).
+Ваш текст обрабатывается на телефоне, никуда не отправляется и не сохраняется. Приложение может показывать рекламу Google AdMob. Там, где этого требует закон, сначала у вас спросят согласие, а изменить выбор можно через **Ad privacy choices** на главном экране. Полный текст — в [политике конфиденциальности](https://kitvarastudio.github.io/privacy/text-toolkit.html).

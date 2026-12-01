@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Qué hace
@@ -144,4 +144,4 @@ No. Después de restaurar una copia, la app te pide primero definir un nuevo PIN
 
 ## Privacidad
 
-Tu PIN, tus apps bloqueadas, el registro de seguridad y las fotos de intrusos se quedan en tu dispositivo y nunca se suben. La versión gratuita muestra anuncios de Google AdMob. Lee la [política de privacidad](https://varian1.github.io/privacy.html) completa.
+Tu PIN, tus apps bloqueadas, el registro de seguridad y las fotos de intrusos se quedan en tu dispositivo y nunca se suben. La versión gratuita muestra anuncios de Google AdMob. Lee la [política de privacidad](https://kitvarastudio.github.io/privacy/applock.html) completa.

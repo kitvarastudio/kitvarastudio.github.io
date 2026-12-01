@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.5
 updated: 2026-11-25
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## What it does
@@ -161,4 +161,4 @@ Printed text in Latin-alphabet languages, Chinese, Japanese and Korean, plus Hin
 
 ## Privacy
 
-Your documents are never uploaded. The free version shows ads from Google AdMob. Read the full [privacy policy](https://varian1.github.io/ocrscanner/privacy.html).
+Your documents are never uploaded. The free version shows ads from Google AdMob. Read the full [privacy policy](https://kitvarastudio.github.io/privacy/ocrscanner.html).

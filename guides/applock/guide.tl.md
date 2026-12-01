@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Ano ang ginagawa nito
@@ -144,4 +144,4 @@ Hindi. Pagkatapos mong i-restore ang backup, hihilingin muna ng app na magtakda 
 
 ## Privacy
 
-Ang iyong PIN, mga naka-lock na app, security log at mga litrato ng nanghimasok ay nasa device mo lang at hindi ina-upload. Ang libreng bersyon ay nagpapakita ng ads mula sa Google AdMob. Basahin ang buong [privacy policy](https://varian1.github.io/privacy.html).
+Ang iyong PIN, mga naka-lock na app, security log at mga litrato ng nanghimasok ay nasa device mo lang at hindi ina-upload. Ang libreng bersyon ay nagpapakita ng ads mula sa Google AdMob. Basahin ang buong [privacy policy](https://kitvarastudio.github.io/privacy/applock.html).

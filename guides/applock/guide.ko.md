@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## What it does
@@ -144,4 +144,4 @@ Premium은 구독이 아니라 한 번만 결제하는 방식입니다. **Settin
 
 ## Privacy
 
-PIN, 잠근 앱, 보안 기록, 침입자 사진은 기기에만 저장되며 업로드되지 않습니다. 무료 버전에는 Google AdMob 광고가 표시됩니다. 자세한 내용은 [개인정보 처리방침](https://varian1.github.io/privacy.html)에서 확인하세요.
+PIN, 잠근 앱, 보안 기록, 침입자 사진은 기기에만 저장되며 업로드되지 않습니다. 무료 버전에는 Google AdMob 광고가 표시됩니다. 자세한 내용은 [개인정보 처리방침](https://kitvarastudio.github.io/privacy/applock.html)에서 확인하세요.

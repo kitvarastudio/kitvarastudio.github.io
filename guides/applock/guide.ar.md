@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -144,4 +144,4 @@ Premium دفعة واحدة وليس اشتراكًا. افتح **Settings** و�
 
 ## الخصوصية
 
-يبقى رقم PIN والتطبيقات المقفلة وسجل الأمان وصور المتسللين على جهازك ولا تُرفع أبدًا. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://varian1.github.io/privacy.html) كاملة.
+يبقى رقم PIN والتطبيقات المقفلة وسجل الأمان وصور المتسللين على جهازك ولا تُرفع أبدًا. تعرض النسخة المجانية إعلانات من Google AdMob. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/applock.html) كاملة.

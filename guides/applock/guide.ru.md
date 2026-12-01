@@ -6,7 +6,7 @@ project: AppLock Without Dashboad
 package: io.github.varian1.applock
 version: 1.0
 updated: 2026-11-10
-privacy: https://varian1.github.io/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/applock.html
 ---
 
 ## Что умеет приложение
@@ -144,4 +144,4 @@ Premium оплачивается один раз, это не подписка. 
 
 ## Конфиденциальность
 
-PIN-код, заблокированные приложения, журнал безопасности и фото нарушителей хранятся на вашем устройстве и никуда не передаются. В бесплатной версии показывается реклама от Google AdMob. Полный текст: [политика конфиденциальности](https://varian1.github.io/privacy.html).
+PIN-код, заблокированные приложения, журнал безопасности и фото нарушителей хранятся на вашем устройстве и никуда не передаются. В бесплатной версии показывается реклама от Google AdMob. Полный текст: [политика конфиденциальности](https://kitvarastudio.github.io/privacy/applock.html).

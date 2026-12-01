@@ -6,7 +6,7 @@ project: OCRScanner
 package: io.github.varian1.ocrscanner
 version: 1.2.0
 updated: 2026-11-21
-privacy: https://varian1.github.io/ocrscanner/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
 ## What it does
@@ -138,4 +138,4 @@ Premiumはサブスクリプションではなく、1回払いです。**Setting
 
 ## Privacy
 
-書類がアップロードされることはありません。無料版では、Google AdMobの広告が表示されます。詳しくは[プライバシーポリシー](https://varian1.github.io/ocrscanner/privacy.html)をご覧ください。
+書類がアップロードされることはありません。無料版では、Google AdMobの広告が表示されます。詳しくは[プライバシーポリシー](https://kitvarastudio.github.io/privacy/ocrscanner.html)をご覧ください。
