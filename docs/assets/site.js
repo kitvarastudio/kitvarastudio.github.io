@@ -30,6 +30,7 @@
         var bar = el('div', 'offer');
         bar.setAttribute('role', 'region');
         bar.setAttribute('lang', h);
+        bar.setAttribute('dir', a.getAttribute('data-dir') || 'ltr'); /* the offer is in its own language, so it takes that language's direction */
         bar.setAttribute('aria-label', a.getAttribute('data-offer'));
         var go = el('a', 'btn', a.getAttribute('data-offer'));
         go.href = a.href;
@@ -42,6 +43,22 @@
         return;
       }
     }
+  })();
+
+  /* 404 page: one file serves every address, so it takes the words of the language folder the address is in. */
+  (function () {
+    var data = doc.getElementById('nf-words');
+    if (!data) return;
+    try {
+      var base = new URL(doc.body.getAttribute('data-root')), all = JSON.parse(data.textContent);
+      var lang = location.pathname.slice(base.pathname.length).split('/')[0], w = all[lang];
+      if (location.origin !== base.origin || !w) return;
+      root.lang = lang; root.dir = w.d; doc.title = w.t;
+      doc.querySelectorAll('[data-nf]').forEach(function (n) {
+        n.textContent = w[n.getAttribute('data-nf')];
+        if (n.href) n.href = base.href + lang + '/#apps';
+      });
+    } catch (e) {}
   })();
 
   /* Contents list: collapsed on phones, open beside the guide on wide screens; marks the section being read. */
@@ -139,10 +156,28 @@
       status.textContent = '';
       if (!q.length) return;
       if (!index) { load().then(function () { if (index) run(); }); return; }
-      var hits = index.filter(function (it) {
-        var hay = norm(it.t + ' ' + (it.s || '') + ' ' + (it.d || ''));
-        return q.every(function (w) { return hay.indexOf(w) !== -1; });
-      }).slice(0, 20);
+      /* Each search word scores by where it lands: a whole word of the entry's own title (a section title, or the guide's
+         title) 3, the start of a word 2, inside a word 1, only in the guide's name or tagline 0.5. A section that matches
+         only through its guide's name is left out: the guide's own entry already stands for it. */
+      var words = function (s) { return norm(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean); };
+      var hits = [];
+      index.forEach(function (it, at) {
+        var own = norm(it.s || it.t), ownWords = words(own), rest = norm(it.s ? it.t : (it.d || ''));
+        var score = 0, inOwn = false;
+        for (var i = 0; i < q.length; i++) {
+          var w = q[i], s = 0;
+          if (ownWords.indexOf(w) !== -1) s = 3;
+          else if (ownWords.some(function (x) { return x.indexOf(w) === 0; })) s = 2;
+          else if (own.indexOf(w) !== -1) s = 1;
+          if (s) inOwn = true;
+          else if (rest.indexOf(w) !== -1) s = 0.5;
+          else return;
+          score += s;
+        }
+        if (it.s && !inOwn) return;
+        hits.push({ it: it, score: score, at: at });
+      });
+      hits = hits.sort(function (a, b) { return b.score - a.score || a.at - b.at; }).slice(0, 20).map(function (h) { return h.it; });
       if (!hits.length) { status.textContent = btn.getAttribute('data-empty'); return; }
       hits.forEach(function (it) {
         var li = el('li'), a = el('a');
