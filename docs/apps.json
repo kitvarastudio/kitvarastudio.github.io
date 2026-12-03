@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T12:59:45.955Z",
+  "updated": "2026-12-03T13:13:09.584Z",
   "languages": [
     "en",
     "id",
@@ -868,7 +868,7 @@
       "package": "io.github.varian1.photometadataviewer",
       "live": true,
       "play": "https://play.google.com/store/apps/details?id=io.github.varian1.photometadataviewer&referrer=utm_source%3Down_apps%26utm_medium%3Dcross_promo%26utm_campaign%3Dmetadata-viewer",
-      "icon": null,
+      "icon": "https://kitvarastudio.github.io/metadata-viewer/shots/icon.png",
       "name": {
         "en": "Photo Metadata Viewer",
         "id": "Photo Metadata Viewer",
@@ -1008,7 +1008,7 @@
       "package": "io.github.varian1.batterymonitor",
       "live": false,
       "play": null,
-      "icon": null,
+      "icon": "https://kitvarastudio.github.io/battery-monitor/shots/icon.png",
       "name": {
         "en": "Battery Monitor",
         "id": "Battery Monitor",

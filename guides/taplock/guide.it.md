@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Cosa fa
@@ -107,4 +107,4 @@ Sì. TapLock è disponibile in 31 lingue. Scegli la tua in **Lock setup**, oppur
 
 ## Privacy
 
-TapLock usa le autorizzazioni Accessibility e Device Admin solo per bloccare lo schermo e non raccoglie dati personali tramite esse. L'app mostra annunci di Google AdMob; dove richiesto, puoi modificare le tue scelte sugli annunci con **Privacy settings** in **Lock setup**. Leggi l'[informativa sulla privacy](https://varian1.github.io/LockAppOnlyWeb/privacy.html) completa.
+TapLock usa le autorizzazioni Accessibility e Device Admin solo per bloccare lo schermo e non raccoglie dati personali tramite esse. L'app mostra annunci di Google AdMob; dove richiesto, puoi modificare le tue scelte sugli annunci con **Privacy settings** in **Lock setup**. Leggi l'[informativa sulla privacy](https://kitvarastudio.github.io/privacy/taplock.html) completa.

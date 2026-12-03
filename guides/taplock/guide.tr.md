@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Ne işe yarar
@@ -107,4 +107,4 @@ Evet. TapLock 31 dilde gelir. Dilini **Lock setup** ekranında seç ya da sistem
 
 ## Gizlilik
 
-TapLock, Erişilebilirlik ve Cihaz Yöneticisi izinlerini yalnızca ekranını kilitlemek için kullanır ve bu izinler üzerinden kişisel veri toplamaz. Uygulama Google AdMob reklamları gösterir; gerekli olan yerlerde reklam tercihlerini **Lock setup** ekranındaki **Privacy settings** ile değiştirebilirsin. Tam [gizlilik politikasını](https://varian1.github.io/LockAppOnlyWeb/privacy.html) oku.
+TapLock, Erişilebilirlik ve Cihaz Yöneticisi izinlerini yalnızca ekranını kilitlemek için kullanır ve bu izinler üzerinden kişisel veri toplamaz. Uygulama Google AdMob reklamları gösterir; gerekli olan yerlerde reklam tercihlerini **Lock setup** ekranındaki **Privacy settings** ile değiştirebilirsin. Tam [gizlilik politikasını](https://kitvarastudio.github.io/privacy/taplock.html) oku.

@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## ماذا يفعل التطبيق
@@ -107,4 +107,4 @@ privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
 
 ## الخصوصية
 
-يستخدم TapLock إذني Accessibility وDevice Admin لقفل شاشتك فقط، ولا يجمع أي بيانات شخصية عبرهما. يعرض التطبيق إعلانات من Google AdMob، ومتى كان ذلك مطلوبًا يمكنك تغيير خيارات الإعلانات من **Privacy settings** في **Lock setup**. اقرأ [سياسة الخصوصية](https://varian1.github.io/LockAppOnlyWeb/privacy.html) كاملة.
+يستخدم TapLock إذني Accessibility وDevice Admin لقفل شاشتك فقط، ولا يجمع أي بيانات شخصية عبرهما. يعرض التطبيق إعلانات من Google AdMob، ومتى كان ذلك مطلوبًا يمكنك تغيير خيارات الإعلانات من **Privacy settings** في **Lock setup**. اقرأ [سياسة الخصوصية](https://kitvarastudio.github.io/privacy/taplock.html) كاملة.

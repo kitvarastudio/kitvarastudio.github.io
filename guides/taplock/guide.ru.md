@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Что умеет приложение
@@ -107,4 +107,4 @@ privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
 
 ## Конфиденциальность
 
-TapLock использует разрешения специальных возможностей и администратора устройства только для блокировки экрана и не собирает через них личные данные. В приложении показывается реклама Google AdMob; там, где это требуется, выбор рекламы можно изменить в пункте **Privacy settings** на экране **Lock setup**. Полный текст: [политика конфиденциальности](https://varian1.github.io/LockAppOnlyWeb/privacy.html).
+TapLock использует разрешения специальных возможностей и администратора устройства только для блокировки экрана и не собирает через них личные данные. В приложении показывается реклама Google AdMob; там, где это требуется, выбор рекламы можно изменить в пункте **Privacy settings** на экране **Lock setup**. Полный текст: [политика конфиденциальности](https://kitvarastudio.github.io/privacy/taplock.html).

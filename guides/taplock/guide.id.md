@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Fungsi aplikasi
@@ -107,4 +107,4 @@ Bisa. TapLock tersedia dalam 31 bahasa. Pilih bahasa Anda di **Lock setup**, ata
 
 ## Privasi
 
-TapLock memakai izin Accessibility dan Device Admin hanya untuk mengunci layar Anda, dan tidak mengumpulkan data pribadi lewat izin tersebut. Aplikasi menampilkan iklan dari Google AdMob; jika diwajibkan, Anda bisa mengubah pilihan iklan lewat **Privacy settings** di **Lock setup**. Baca [kebijakan privasi](https://varian1.github.io/LockAppOnlyWeb/privacy.html) selengkapnya.
+TapLock memakai izin Accessibility dan Device Admin hanya untuk mengunci layar Anda, dan tidak mengumpulkan data pribadi lewat izin tersebut. Aplikasi menampilkan iklan dari Google AdMob; jika diwajibkan, Anda bisa mengubah pilihan iklan lewat **Privacy settings** di **Lock setup**. Baca [kebijakan privasi](https://kitvarastudio.github.io/privacy/taplock.html) selengkapnya.

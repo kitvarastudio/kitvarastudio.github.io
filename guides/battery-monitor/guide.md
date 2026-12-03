@@ -6,7 +6,7 @@ project: battery-monitor
 package: io.github.varian1.batterymonitor
 version: 0.1.0
 updated: 2026-12-02
-privacy: https://varian1.github.io/batterymonitor/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/battery-monitor.html
 ---
 
 ## What it does
@@ -74,4 +74,4 @@ No. There is no account and no cloud. Your battery history stays on your phone.
 
 ## Privacy
 
-Your battery history stays on your phone. The free version shows ads from Google AdMob, which collects some device data, such as the advertising ID and approximate location. Read the [privacy policy](https://varian1.github.io/batterymonitor/privacy.html).
+Your battery history stays on your phone. The free version shows ads from Google AdMob, which collects some device data, such as the advertising ID and approximate location. Read the [privacy policy](https://kitvarastudio.github.io/privacy/battery-monitor.html).

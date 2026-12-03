@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Ứng dụng làm được gì
@@ -107,4 +107,4 @@ Có. TapLock có 31 ngôn ngữ. Hãy chọn ngôn ngữ của bạn trên **Loc
 
 ## Quyền riêng tư
 
-TapLock chỉ dùng quyền Accessibility và Device Admin để khóa màn hình, và không thu thập dữ liệu cá nhân qua các quyền này. Ứng dụng hiển thị quảng cáo từ Google AdMob; ở nơi có yêu cầu, bạn có thể thay đổi lựa chọn quảng cáo bằng **Privacy settings** trên **Lock setup**. Đọc toàn văn [chính sách quyền riêng tư](https://varian1.github.io/LockAppOnlyWeb/privacy.html).
+TapLock chỉ dùng quyền Accessibility và Device Admin để khóa màn hình, và không thu thập dữ liệu cá nhân qua các quyền này. Ứng dụng hiển thị quảng cáo từ Google AdMob; ở nơi có yêu cầu, bạn có thể thay đổi lựa chọn quảng cáo bằng **Privacy settings** trên **Lock setup**. Đọc toàn văn [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/taplock.html).

@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## What it does
@@ -107,4 +107,4 @@ Accessibility lock के लिए Android 9 या नया चाहिए�
 
 ## Privacy
 
-TapLock, Accessibility और Device Admin अनुमतियों का उपयोग केवल आपकी स्क्रीन लॉक करने के लिए करता है, और इनसे कोई निजी डेटा इकट्ठा नहीं करता। ऐप में Google AdMob के विज्ञापन दिखते हैं; जहाँ ज़रूरी हो, वहाँ आप **Lock setup** में **Privacy settings** से अपनी विज्ञापन पसंद बदल सकते हैं। पूरी [निजता नीति](https://varian1.github.io/LockAppOnlyWeb/privacy.html) पढ़ें।
+TapLock, Accessibility और Device Admin अनुमतियों का उपयोग केवल आपकी स्क्रीन लॉक करने के लिए करता है, और इनसे कोई निजी डेटा इकट्ठा नहीं करता। ऐप में Google AdMob के विज्ञापन दिखते हैं; जहाँ ज़रूरी हो, वहाँ आप **Lock setup** में **Privacy settings** से अपनी विज्ञापन पसंद बदल सकते हैं। पूरी [निजता नीति](https://kitvarastudio.github.io/privacy/taplock.html) पढ़ें।

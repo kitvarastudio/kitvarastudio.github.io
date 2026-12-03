@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## TapLock ทำอะไรได้บ้าง
@@ -107,4 +107,4 @@ Accessibility lock ต้องใช้ Android 9 ขึ้นไป ส่ว�
 
 ## ความเป็นส่วนตัว
 
-TapLock ใช้สิทธิ์ Accessibility และ Device Admin เพื่อล็อกหน้าจอเท่านั้น และไม่เก็บข้อมูลส่วนบุคคลผ่านสิทธิ์เหล่านี้ แอปแสดงโฆษณาจาก Google AdMob ในพื้นที่ที่กฎหมายกำหนด คุณเปลี่ยนตัวเลือกโฆษณาได้ที่ **Privacy settings** ในหน้า **Lock setup** อ่าน[นโยบายความเป็นส่วนตัว](https://varian1.github.io/LockAppOnlyWeb/privacy.html)ฉบับเต็มได้ที่ลิงก์นี้
+TapLock ใช้สิทธิ์ Accessibility และ Device Admin เพื่อล็อกหน้าจอเท่านั้น และไม่เก็บข้อมูลส่วนบุคคลผ่านสิทธิ์เหล่านี้ แอปแสดงโฆษณาจาก Google AdMob ในพื้นที่ที่กฎหมายกำหนด คุณเปลี่ยนตัวเลือกโฆษณาได้ที่ **Privacy settings** ในหน้า **Lock setup** อ่าน[นโยบายความเป็นส่วนตัว](https://kitvarastudio.github.io/privacy/taplock.html)ฉบับเต็มได้ที่ลิงก์นี้

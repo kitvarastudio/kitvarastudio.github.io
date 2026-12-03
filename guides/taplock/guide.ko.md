@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## 주요 기능
@@ -107,4 +107,4 @@ TapLock은 31개 언어를 지원합니다. **Lock setup**에서 원하는 언�
 
 ## 개인정보 보호
 
-TapLock은 Accessibility와 Device Admin 권한을 화면을 잠그는 데에만 사용하며, 이 권한으로 개인정보를 수집하지 않습니다. 앱에는 Google AdMob 광고가 표시됩니다. 필요한 지역에서는 **Lock setup**의 **Privacy settings**에서 광고 선택을 바꿀 수 있습니다. 전체 [개인정보 처리방침](https://varian1.github.io/LockAppOnlyWeb/privacy.html)을 확인하세요.
+TapLock은 Accessibility와 Device Admin 권한을 화면을 잠그는 데에만 사용하며, 이 권한으로 개인정보를 수집하지 않습니다. 앱에는 Google AdMob 광고가 표시됩니다. 필요한 지역에서는 **Lock setup**의 **Privacy settings**에서 광고 선택을 바꿀 수 있습니다. 전체 [개인정보 처리방침](https://kitvarastudio.github.io/privacy/taplock.html)을 확인하세요.

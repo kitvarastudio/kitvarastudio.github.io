@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## 功能简介
@@ -107,4 +107,4 @@ TapLock 支持 31 种语言。你可以在 **Lock setup** 页面选择语言，�
 
 ## 隐私
 
-TapLock 使用无障碍和 Device Admin 权限只是为了锁定屏幕，不会通过这些权限收集任何个人数据。应用会显示 Google AdMob 的广告；在需要的地区，你可以在 **Lock setup** 页面通过 **Privacy settings** 更改广告选择。请阅读完整的[隐私政策](https://varian1.github.io/LockAppOnlyWeb/privacy.html)。
+TapLock 使用无障碍和 Device Admin 权限只是为了锁定屏幕，不会通过这些权限收集任何个人数据。应用会显示 Google AdMob 的广告；在需要的地区，你可以在 **Lock setup** 页面通过 **Privacy settings** 更改广告选择。请阅读完整的[隐私政策](https://kitvarastudio.github.io/privacy/taplock.html)。

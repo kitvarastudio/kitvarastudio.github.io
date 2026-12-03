@@ -6,7 +6,7 @@ project: LOCKAPPONLY
 package: io.github.varian1.screenlock
 version: 1.1.0
 updated: 2026-11-17
-privacy: https://varian1.github.io/LockAppOnlyWeb/privacy.html
+privacy: https://kitvarastudio.github.io/privacy/taplock.html
 ---
 
 ## Ano ang magagawa nito
@@ -107,4 +107,4 @@ Oo. May 31 wika ang TapLock. Piliin ang wika mo sa **Lock setup**, o iwanan ang 
 
 ## Privacy
 
-Ginagamit lang ng TapLock ang mga pahintulot na Accessibility at Device Admin para i-lock ang screen mo, at hindi ito nangongolekta ng personal na data sa pamamagitan ng mga ito. Nagpapakita ang app ng ads mula sa Google AdMob; kung kinakailangan, mababago mo ang ad choices mo sa **Privacy settings** sa **Lock setup**. Basahin ang buong [privacy policy](https://varian1.github.io/LockAppOnlyWeb/privacy.html).
+Ginagamit lang ng TapLock ang mga pahintulot na Accessibility at Device Admin para i-lock ang screen mo, at hindi ito nangongolekta ng personal na data sa pamamagitan ng mga ito. Nagpapakita ang app ng ads mula sa Google AdMob; kung kinakailangan, mababago mo ang ad choices mo sa **Privacy settings** sa **Lock setup**. Basahin ang buong [privacy policy](https://kitvarastudio.github.io/privacy/taplock.html).
