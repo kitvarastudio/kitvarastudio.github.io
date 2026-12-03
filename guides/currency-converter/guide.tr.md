@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Ne işe yarar
@@ -84,4 +84,4 @@ Hayır. Uygulama yalnızca dünya para birimlerini gösterir.
 
 ## Gizlilik
 
-Tutarlarınız ve kayıtlı para birimleriniz telefonunuzda kalır; uygulama kurları almak için seçtiğiniz kur kaynağına bağlanır. Uygulama ücretsizdir ve Google AdMob reklamları gösterir; AdMob cihaz tanımlayıcılarını, yaklaşık konumu ve uygulama etkileşimlerini toplayabilir. Yasaların gerektirdiği yerlerde önce izniniz istenir ve tercihinizi Settings bölümünden değiştirebilirsiniz. Gizlilik politikası henüz yayımlanmadı.
+Tutarlarınız ve kayıtlı para birimleriniz telefonunuzda kalır; uygulama kurları almak için seçtiğiniz kur kaynağına bağlanır. Uygulama ücretsizdir ve Google AdMob reklamları gösterir; AdMob cihaz tanımlayıcılarını, yaklaşık konumu ve uygulama etkileşimlerini toplayabilir. Yasaların gerektirdiği yerlerde önce izniniz istenir ve tercihinizi Settings bölümünden değiştirebilirsiniz. [Gizlilik politikasını](https://kitvarastudio.github.io/privacy/currency-converter.html) çevrimiçi okuyabilirsiniz.

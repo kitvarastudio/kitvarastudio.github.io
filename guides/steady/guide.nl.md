@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Wat de app doet
@@ -122,4 +122,4 @@ Nee. De app helpt je routines op te bouwen. Hij meet, diagnosticeert of behandel
 
 ## Privacy
 
-Je gewoontes en check-ins staan op je telefoon. Er is geen account en geen cloudsynchronisatie, en Steady stuurt je gegevens over gewoontes niet naar een server. De gratis versie kan advertenties tonen; je advertentiekeuzes bekijk je onder **Privacy** in **Settings**.
+Je gewoontes en check-ins staan op je telefoon. Er is geen account en geen cloudsynchronisatie, en Steady stuurt je gegevens over gewoontes niet naar een server. De gratis versie kan advertenties tonen; je advertentiekeuzes bekijk je onder **Privacy** in **Settings**. Je kunt het [privacybeleid](https://kitvarastudio.github.io/privacy/steady.html) online lezen.

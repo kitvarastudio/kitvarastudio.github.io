@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Apa fungsinya
@@ -122,4 +122,4 @@ Bukan. Steady membantumu membangun rutinitas. Steady tidak mengukur, mendiagnosi
 
 ## Privasi
 
-Kebiasaan dan check-in-mu tersimpan di ponselmu. Tidak ada akun dan tidak ada sinkronisasi cloud, dan Steady tidak mengirim data kebiasaanmu ke server mana pun. Versi gratis mungkin menampilkan iklan; kamu bisa meninjau pilihan iklanmu di bawah **Privacy** di **Settings**.
+Kebiasaan dan check-in-mu tersimpan di ponselmu. Tidak ada akun dan tidak ada sinkronisasi cloud, dan Steady tidak mengirim data kebiasaanmu ke server mana pun. Versi gratis mungkin menampilkan iklan; kamu bisa meninjau pilihan iklanmu di bawah **Privacy** di **Settings**. Kamu bisa membaca [kebijakan privasi](https://kitvarastudio.github.io/privacy/steady.html) secara online.

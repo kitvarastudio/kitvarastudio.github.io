@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## 功能简介
@@ -84,4 +84,4 @@ Currency Converter 可以把一笔金额同时换算成你保存的所有货币�
 
 ## 隐私
 
-你输入的金额和保存的货币只存储在手机上，应用只会连接你所选的汇率来源来获取汇率。应用免费，并展示 Google AdMob 的广告，Google AdMob 可能会收集设备标识符、大致位置和应用互动信息；在法律要求的地区，应用会先征求你的同意，你可以随时在 Settings 中更改选择。隐私政策暂未发布。
+你输入的金额和保存的货币只存储在手机上，应用只会连接你所选的汇率来源来获取汇率。应用免费，并展示 Google AdMob 的广告，Google AdMob 可能会收集设备标识符、大致位置和应用互动信息；在法律要求的地区，应用会先征求你的同意，你可以随时在 Settings 中更改选择。你可以在线阅读[隐私政策](https://kitvarastudio.github.io/privacy/currency-converter.html)。

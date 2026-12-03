@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Ano ang ginagawa nito
@@ -84,4 +84,4 @@ Hindi. Mga currency ng mundo lamang ang ipinapakita ng app.
 
 ## Privacy
 
-Nananatili sa telepono mo ang mga halaga at naka-save mong currency, at kokontakin ng app ang pinagkukunan ng rate na pinili mo para kumuha ng mga rate. Libre ang app at nagpapakita ng mga ad mula sa Google AdMob, na maaaring mangolekta ng device identifier, tinatayang lokasyon, at mga pakikipag-ugnayan sa app; kung kinakailangan ng batas, hihingin muna ang pahintulot mo at puwede mong baguhin ang pasya mo sa Settings. Wala pang nailalathalang patakaran sa privacy.
+Nananatili sa telepono mo ang mga halaga at naka-save mong currency, at kokontakin ng app ang pinagkukunan ng rate na pinili mo para kumuha ng mga rate. Libre ang app at nagpapakita ng mga ad mula sa Google AdMob, na maaaring mangolekta ng device identifier, tinatayang lokasyon, at mga pakikipag-ugnayan sa app; kung kinakailangan ng batas, hihingin muna ang pahintulot mo at puwede mong baguhin ang pasya mo sa Settings. Mababasa mo online ang [patakaran sa privacy](https://kitvarastudio.github.io/privacy/currency-converter.html).

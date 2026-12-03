@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## O que ele faz
@@ -122,4 +122,4 @@ Não. Ele ajuda você a criar rotinas. Não mede, não diagnostica e não trata 
 
 ## Privacidade
 
-Seus hábitos e marcações ficam guardados no seu celular. Não há conta nem sincronização na nuvem, e o Steady não envia os dados dos seus hábitos a nenhum servidor. A versão grátis pode exibir anúncios; você pode revisar suas escolhas de anúncios em **Privacy**, dentro de **Settings**.
+Seus hábitos e marcações ficam guardados no seu celular. Não há conta nem sincronização na nuvem, e o Steady não envia os dados dos seus hábitos a nenhum servidor. A versão grátis pode exibir anúncios; você pode revisar suas escolhas de anúncios em **Privacy**, dentro de **Settings**. Você pode ler a [política de privacidade](https://kitvarastudio.github.io/privacy/steady.html) online.

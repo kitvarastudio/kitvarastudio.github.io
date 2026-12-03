@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.2
 updated: 2026-11-25
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## What it does
@@ -95,4 +95,4 @@ No. The app shows world currencies only.
 
 ## Privacy
 
-Your amounts and saved currencies stay on your phone, and the app contacts the rate source you choose to get rates. The app is free and shows ads from Google AdMob, which may collect device identifiers, approximate location and app interactions; where the law requires it, you're asked for consent first and can change your choice in Settings. A privacy policy is not published yet.
+Your amounts and saved currencies stay on your phone, and the app contacts the rate source you choose to get rates. The app is free and shows ads from Google AdMob, which may collect device identifiers, approximate location and app interactions; where the law requires it, you're asked for consent first and can change your choice in Settings. You can read the [privacy policy](https://kitvarastudio.github.io/privacy/currency-converter.html) online.

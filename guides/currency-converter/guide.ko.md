@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## 앱 소개
@@ -84,4 +84,4 @@ Currency Converter는 입력한 금액을 저장해 둔 모든 통화로 한 번
 
 ## 개인정보
 
-입력한 금액과 저장한 통화는 휴대폰에만 보관되며, 앱은 환율을 받기 위해 사용자가 선택한 환율 출처에 접속합니다. 앱은 무료이고 Google AdMob 광고를 표시합니다. AdMob은 기기 식별자, 대략적인 위치, 앱 사용 기록을 수집할 수 있습니다. 법에서 요구하는 경우 먼저 동의를 묻고, 선택은 Settings에서 바꿀 수 있습니다. 개인정보 처리방침은 아직 게시되지 않았습니다.
+입력한 금액과 저장한 통화는 휴대폰에만 보관되며, 앱은 환율을 받기 위해 사용자가 선택한 환율 출처에 접속합니다. 앱은 무료이고 Google AdMob 광고를 표시합니다. AdMob은 기기 식별자, 대략적인 위치, 앱 사용 기록을 수집할 수 있습니다. 법에서 요구하는 경우 먼저 동의를 묻고, 선택은 Settings에서 바꿀 수 있습니다. [개인정보 처리방침](https://kitvarastudio.github.io/privacy/currency-converter.html)은 온라인에서 읽을 수 있습니다.

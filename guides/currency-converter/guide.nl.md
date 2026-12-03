@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Wat de app doet
@@ -84,4 +84,4 @@ Nee. De app toont alleen wereldvaluta.
 
 ## Privacy
 
-Je bedragen en opgeslagen valuta blijven op je telefoon en de app maakt verbinding met de koersbron die je kiest om koersen op te halen. De app is gratis en toont advertenties van Google AdMob, die apparaat-ID's, een geschatte locatie en interacties met de app kunnen verzamelen. Waar de wet dat vereist, vragen we eerst om toestemming en kun je je keuze wijzigen bij Settings. Er is nog geen privacybeleid gepubliceerd.
+Je bedragen en opgeslagen valuta blijven op je telefoon en de app maakt verbinding met de koersbron die je kiest om koersen op te halen. De app is gratis en toont advertenties van Google AdMob, die apparaat-ID's, een geschatte locatie en interacties met de app kunnen verzamelen. Waar de wet dat vereist, vragen we eerst om toestemming en kun je je keuze wijzigen bij Settings. Je kunt het [privacybeleid](https://kitvarastudio.github.io/privacy/currency-converter.html) online lezen.

@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Was die App kann
@@ -122,4 +122,4 @@ Nein. Die App hilft dir beim Aufbau von Routinen. Sie misst, diagnostiziert oder
 
 ## Datenschutz
 
-Deine Gewohnheiten und Check-ins werden auf deinem Handy gespeichert. Es gibt kein Konto und keine Cloud-Synchronisierung, und Steady sendet deine Gewohnheitsdaten an keinen Server. Die kostenlose Version zeigt eventuell Werbung. Deine Werbeoptionen findest du unter **Privacy** in **Settings**.
+Deine Gewohnheiten und Check-ins werden auf deinem Handy gespeichert. Es gibt kein Konto und keine Cloud-Synchronisierung, und Steady sendet deine Gewohnheitsdaten an keinen Server. Die kostenlose Version zeigt eventuell Werbung. Deine Werbeoptionen findest du unter **Privacy** in **Settings**. Die [Datenschutzerklärung](https://kitvarastudio.github.io/privacy/steady.html) kannst du online lesen.

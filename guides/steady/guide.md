@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 
 updated: 2026-11-25
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## What it does
@@ -133,4 +133,4 @@ No. It helps you build routines. It does not measure, diagnose or treat any heal
 
 ## Privacy
 
-Your habits and check-ins are stored on your phone. There is no account and no cloud sync, and Steady does not send your habit data to any server. The free version may show ads; you can review your ad choices under **Privacy** in **Settings**.
+Your habits and check-ins are stored on your phone. There is no account and no cloud sync, and Steady does not send your habit data to any server. The free version may show ads; you can review your ad choices under **Privacy** in **Settings**. You can read the [privacy policy](https://kitvarastudio.github.io/privacy/steady.html) online.

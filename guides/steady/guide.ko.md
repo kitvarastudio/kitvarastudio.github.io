@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## 무엇을 하는 앱인가요
@@ -122,4 +122,4 @@ Steady 프리미엄은 앱 안에서 스토어 계정으로 구매해요. **Sett
 
 ## 개인정보 보호
 
-습관과 체크인 기록은 휴대폰에 저장돼요. 계정도 클라우드 동기화도 없으며, Steady는 습관 데이터를 어떤 서버로도 보내지 않아요. 무료 버전에는 광고가 표시될 수 있고, 광고 선택 사항은 **Settings**의 **Privacy**에서 확인할 수 있어요.
+습관과 체크인 기록은 휴대폰에 저장돼요. 계정도 클라우드 동기화도 없으며, Steady는 습관 데이터를 어떤 서버로도 보내지 않아요. 무료 버전에는 광고가 표시될 수 있고, 광고 선택 사항은 **Settings**의 **Privacy**에서 확인할 수 있어요. [개인정보 처리방침](https://kitvarastudio.github.io/privacy/steady.html)은 온라인에서 읽을 수 있어요.

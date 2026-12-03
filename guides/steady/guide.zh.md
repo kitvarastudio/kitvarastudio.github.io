@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## 这款应用能做什么
@@ -122,4 +122,4 @@ Steady 高级版通过你的商店账号在应用内购买。打开 **Settings**
 
 ## 隐私
 
-你的习惯和打卡记录保存在手机里。没有账号，没有云同步，Steady 不会把你的习惯数据发送到任何服务器。免费版可能会显示广告；你可以在 **Settings** 的 **Privacy** 下查看广告选项。
+你的习惯和打卡记录保存在手机里。没有账号，没有云同步，Steady 不会把你的习惯数据发送到任何服务器。免费版可能会显示广告；你可以在 **Settings** 的 **Privacy** 下查看广告选项。你可以在线阅读[隐私政策](https://kitvarastudio.github.io/privacy/steady.html)。

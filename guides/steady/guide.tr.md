@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Ne işe yarar
@@ -122,4 +122,4 @@ Hayır. Rutin oluşturmanıza yardımcı olur. Hiçbir sağlık durumunu ölçme
 
 ## Gizlilik
 
-Alışkanlıklarınız ve işaretlemeleriniz telefonunuzda saklanır. Hesap ve bulut senkronizasyonu yoktur, Steady alışkanlık verilerinizi hiçbir sunucuya göndermez. Ücretsiz sürümde reklam gösterilebilir; reklam tercihlerinizi **Settings** içindeki **Privacy** bölümünden inceleyebilirsiniz.
+Alışkanlıklarınız ve işaretlemeleriniz telefonunuzda saklanır. Hesap ve bulut senkronizasyonu yoktur, Steady alışkanlık verilerinizi hiçbir sunucuya göndermez. Ücretsiz sürümde reklam gösterilebilir; reklam tercihlerinizi **Settings** içindeki **Privacy** bölümünden inceleyebilirsiniz. [Gizlilik politikasını](https://kitvarastudio.github.io/privacy/steady.html) çevrimiçi okuyabilirsiniz.

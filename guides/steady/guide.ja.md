@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## このアプリでできること
@@ -122,4 +122,4 @@ Steady Premium は、ストアのアカウントを使って、アプリ内で�
 
 ## プライバシー
 
-習慣とチェックインのデータは、スマホの中に保存されます。アカウントもクラウド同期もなく、Steady が習慣のデータをサーバーに送信することはありません。無料版では広告が表示されることがあります。広告に関する設定は、**Settings** の **Privacy** で確認できます。
+習慣とチェックインのデータは、スマホの中に保存されます。アカウントもクラウド同期もなく、Steady が習慣のデータをサーバーに送信することはありません。無料版では広告が表示されることがあります。広告に関する設定は、**Settings** の **Privacy** で確認できます。[プライバシーポリシー](https://kitvarastudio.github.io/privacy/steady.html)はオンラインで読めます。

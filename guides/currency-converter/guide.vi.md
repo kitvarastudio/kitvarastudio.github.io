@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Ứng dụng làm được gì
@@ -84,4 +84,4 @@ Không. Ứng dụng chỉ hiển thị các loại tiền tệ của các quố
 
 ## Quyền riêng tư
 
-Số tiền bạn nhập và các loại tiền đã lưu chỉ nằm trên điện thoại của bạn, và ứng dụng chỉ kết nối đến nguồn tỷ giá bạn chọn để lấy tỷ giá. Ứng dụng miễn phí và hiển thị quảng cáo từ Google AdMob, có thể thu thập mã định danh thiết bị, vị trí gần đúng và tương tác với ứng dụng; nơi luật yêu cầu, bạn sẽ được hỏi sự đồng ý trước và có thể đổi lựa chọn trong Settings. Chính sách quyền riêng tư hiện chưa được công bố.
+Số tiền bạn nhập và các loại tiền đã lưu chỉ nằm trên điện thoại của bạn, và ứng dụng chỉ kết nối đến nguồn tỷ giá bạn chọn để lấy tỷ giá. Ứng dụng miễn phí và hiển thị quảng cáo từ Google AdMob, có thể thu thập mã định danh thiết bị, vị trí gần đúng và tương tác với ứng dụng; nơi luật yêu cầu, bạn sẽ được hỏi sự đồng ý trước và có thể đổi lựa chọn trong Settings. Bạn có thể đọc [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/currency-converter.html) trực tuyến.

@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Apa yang aplikasi ini boleh buat
@@ -122,4 +122,4 @@ Bukan. Ia membantu anda membina rutin. Ia tidak mengukur, mendiagnosis atau mera
 
 ## Privasi
 
-Tabiat dan daftar masuk anda disimpan di telefon. Tiada akaun dan tiada segerak awan, dan Steady tidak menghantar data tabiat anda ke mana-mana pelayan. Versi percuma mungkin memaparkan iklan; anda boleh menyemak pilihan iklan anda di bawah **Privacy** dalam **Settings**.
+Tabiat dan daftar masuk anda disimpan di telefon. Tiada akaun dan tiada segerak awan, dan Steady tidak menghantar data tabiat anda ke mana-mana pelayan. Versi percuma mungkin memaparkan iklan; anda boleh menyemak pilihan iklan anda di bawah **Privacy** dalam **Settings**. Anda boleh membaca [dasar privasi](https://kitvarastudio.github.io/privacy/steady.html) dalam talian.

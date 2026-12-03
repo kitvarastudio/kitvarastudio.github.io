@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Ano ang ginagawa nito
@@ -122,4 +122,4 @@ Hindi. Tumutulong ito sa pagbuo ng routine. Hindi ito sumusukat, nagdidiagnose o
 
 ## Privacy
 
-Nakatago sa phone mo ang mga habit at check-in mo. Walang account at walang cloud sync, at hindi nagpapadala ang Steady ng habit data mo sa anumang server. Maaaring magpakita ng mga ad ang libreng bersyon; masusuri mo ang mga ad choice mo sa ilalim ng **Privacy** sa **Settings**.
+Nakatago sa phone mo ang mga habit at check-in mo. Walang account at walang cloud sync, at hindi nagpapadala ang Steady ng habit data mo sa anumang server. Maaaring magpakita ng mga ad ang libreng bersyon; masusuri mo ang mga ad choice mo sa ilalim ng **Privacy** sa **Settings**. Mababasa mo online ang [patakaran sa privacy](https://kitvarastudio.github.io/privacy/steady.html).

@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Apa yang aplikasi ini lakukan
@@ -84,4 +84,4 @@ Tidak. Aplikasi ini hanya memaparkan mata wang dunia.
 
 ## Privasi
 
-Jumlah dan mata wang yang anda simpan kekal dalam telefon anda, dan aplikasi menghubungi sumber kadar yang anda pilih untuk mendapatkan kadar. Aplikasi ini percuma dan memaparkan iklan daripada Google AdMob, yang mungkin mengumpulkan pengecam peranti, lokasi anggaran dan interaksi dalam aplikasi; jika dikehendaki oleh undang-undang, anda akan diminta memberi persetujuan terlebih dahulu dan boleh mengubah pilihan anda dalam Settings. Dasar privasi belum diterbitkan.
+Jumlah dan mata wang yang anda simpan kekal dalam telefon anda, dan aplikasi menghubungi sumber kadar yang anda pilih untuk mendapatkan kadar. Aplikasi ini percuma dan memaparkan iklan daripada Google AdMob, yang mungkin mengumpulkan pengecam peranti, lokasi anggaran dan interaksi dalam aplikasi; jika dikehendaki oleh undang-undang, anda akan diminta memberi persetujuan terlebih dahulu dan boleh mengubah pilihan anda dalam Settings. Anda boleh membaca [dasar privasi](https://kitvarastudio.github.io/privacy/currency-converter.html) dalam talian.

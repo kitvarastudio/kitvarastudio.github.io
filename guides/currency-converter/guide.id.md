@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Apa fungsinya
@@ -84,4 +84,4 @@ Tidak. Aplikasi ini hanya menampilkan mata uang dunia.
 
 ## Privasi
 
-Jumlah dan mata uang tersimpan Anda tetap ada di ponsel, dan aplikasi menghubungi sumber kurs yang Anda pilih untuk mengambil kurs. Aplikasi ini gratis dan menampilkan iklan dari Google AdMob, yang dapat mengumpulkan pengenal perangkat, perkiraan lokasi, dan interaksi di aplikasi; jika diwajibkan oleh hukum, Anda akan dimintai persetujuan terlebih dahulu dan dapat mengubah pilihan di Settings. Kebijakan privasi belum diterbitkan.
+Jumlah dan mata uang tersimpan Anda tetap ada di ponsel, dan aplikasi menghubungi sumber kurs yang Anda pilih untuk mengambil kurs. Aplikasi ini gratis dan menampilkan iklan dari Google AdMob, yang dapat mengumpulkan pengenal perangkat, perkiraan lokasi, dan interaksi di aplikasi; jika diwajibkan oleh hukum, Anda akan dimintai persetujuan terlebih dahulu dan dapat mengubah pilihan di Settings. Anda dapat membaca [kebijakan privasi](https://kitvarastudio.github.io/privacy/currency-converter.html) secara online.

@@ -6,7 +6,7 @@ project: steady healthy app
 package: com.varian.steady
 version: 1.0.0
 updated: 2026-11-10
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/steady.html
 ---
 
 ## Steady làm được gì
@@ -122,4 +122,4 @@ Không. Steady giúp bạn xây dựng nếp sống. Ứng dụng không đo lư
 
 ## Quyền riêng tư
 
-Thói quen và lịch sử điểm danh của bạn được lưu trên điện thoại. Không có tài khoản, không đồng bộ đám mây, và Steady không gửi dữ liệu thói quen của bạn đến bất kỳ máy chủ nào. Bản miễn phí có thể hiển thị quảng cáo; bạn có thể xem lại lựa chọn quảng cáo trong mục **Privacy** của **Settings**.
+Thói quen và lịch sử điểm danh của bạn được lưu trên điện thoại. Không có tài khoản, không đồng bộ đám mây, và Steady không gửi dữ liệu thói quen của bạn đến bất kỳ máy chủ nào. Bản miễn phí có thể hiển thị quảng cáo; bạn có thể xem lại lựa chọn quảng cáo trong mục **Privacy** của **Settings**. Bạn có thể đọc [chính sách quyền riêng tư](https://kitvarastudio.github.io/privacy/steady.html) trực tuyến.

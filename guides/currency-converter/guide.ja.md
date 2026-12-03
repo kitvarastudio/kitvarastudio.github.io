@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## What it does
@@ -84,4 +84,4 @@ Currency Converterは、ひとつの金額を保存した通貨すべてに一�
 
 ## Privacy
 
-入力した金額と保存した通貨は、スマートフォンの中にだけ保存されます。アプリは、レートを取得するために、あなたが選んだレートの取得元に接続します。アプリは無料で、Google AdMob の広告を表示します。AdMob は、端末の識別子、おおよその位置情報、アプリの操作内容を収集することがあります。法律で必要とされる場合は、先に同意をお尋ねし、あとから Settings で変更できます。プライバシーポリシーはまだ公開されていません。
+入力した金額と保存した通貨は、スマートフォンの中にだけ保存されます。アプリは、レートを取得するために、あなたが選んだレートの取得元に接続します。アプリは無料で、Google AdMob の広告を表示します。AdMob は、端末の識別子、おおよその位置情報、アプリの操作内容を収集することがあります。法律で必要とされる場合は、先に同意をお尋ねし、あとから Settings で変更できます。[プライバシーポリシー](https://kitvarastudio.github.io/privacy/currency-converter.html)はオンラインで読めます。

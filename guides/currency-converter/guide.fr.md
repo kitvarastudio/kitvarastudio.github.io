@@ -6,7 +6,7 @@ project: currency-converter
 package: io.github.varian1.currencyconverter
 version: 1.0.0
 updated: 2026-11-18
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/currency-converter.html
 ---
 
 ## Ce que fait l'appli
@@ -84,4 +84,4 @@ Non. L'appli affiche uniquement les devises du monde.
 
 ## Confidentialité
 
-Vos montants et vos devises enregistrées restent sur votre téléphone, et l'appli contacte la source de taux que vous avez choisie pour obtenir les taux. L'appli est gratuite et affiche des publicités de Google AdMob, qui peut collecter des identifiants d'appareil, une localisation approximative et des interactions avec l'appli ; lorsque la loi l'exige, votre consentement est demandé d'abord et vous pouvez modifier votre choix dans **Settings**. Aucune politique de confidentialité n'est encore publiée.
+Vos montants et vos devises enregistrées restent sur votre téléphone, et l'appli contacte la source de taux que vous avez choisie pour obtenir les taux. L'appli est gratuite et affiche des publicités de Google AdMob, qui peut collecter des identifiants d'appareil, une localisation approximative et des interactions avec l'appli ; lorsque la loi l'exige, votre consentement est demandé d'abord et vous pouvez modifier votre choix dans **Settings**. Vous pouvez lire la [politique de confidentialité](https://kitvarastudio.github.io/privacy/currency-converter.html) en ligne.
