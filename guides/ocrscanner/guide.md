@@ -1,11 +1,11 @@
 ---
-title: OCR Scanner: Image to Text PDF
+title: Offline OCR Scanner & Search
 name: OCRScanner
 tagline: Scan documents to editable text on your device. Search, copy and share as PDF.
 project: OCRScanner
 package: io.github.varian1.ocrscanner
-version: 1.2.5
-updated: 2026-11-25
+version: 1.2.8
+updated: 2026-12-02
 privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
@@ -26,9 +26,11 @@ OCRScanner photographs a paper page, straightens it and reads the text on your p
 
 ![The Scans list with the Scan and Import buttons](shots/01-home.png)
 
+To start faster, long-press the app icon and choose **Scan** or **Import PDF**. If **App lock** is on, unlock the app first. If you have unsaved pages open, the app asks before it replaces them.
+
 ## Scan a page
 
-1. Tap **Scan** and point the camera at the page. Tap the shutter button to take the photo.
+1. Tap **Scan** and point the camera at the page. An outline shows the page edges the app finds. Tap the shutter button to take the photo.
 2. On **Review**, the page edges are found for you. Drag a blue corner if an edge is off, or tap **Full page** to keep the whole photo.
 3. Pick a filter to clean the page: **Original**, **Magic**, **Gray** or **B&W**.
 4. Tap **Rotate 90°** if the page is sideways, or **Retake** to photograph it again.
@@ -36,7 +38,7 @@ OCRScanner photographs a paper page, straightens it and reads the text on your p
 
 ![Review screen with the page corners, filters and the Recognize text button](shots/02-review.png)
 
-To scan several pages into one document, open the scan later, tap **⋯** and choose **Add pages**.
+To scan several pages into one document, open the scan later, tap **⋯** and choose **Add pages**. The new pages are read in the scan's own text language.
 
 ## Import a PDF
 
@@ -71,6 +73,8 @@ If you have unsaved pages open, the app asks before it replaces them.
 
 ![Result screen: the page above, the recognized text below, with Edit, Copy, Share and Save](shots/03-result.png)
 
+To copy and share the text as paragraphs instead of single lines, turn on the paragraphs switch in Settings. Copy and Share then join the lines of each paragraph. The text file, the PDF and your saved text do not change.
+
 ## Find a scan by its text
 
 1. On **Scans**, tap **Search text in your scans**.
@@ -80,6 +84,15 @@ If you have unsaved pages open, the app asks before it replaces them.
 ![Searching for the word "lighting" finds the scan that contains it](shots/04-search.png)
 
 To see only the scans with one tag, tap that tag under the search field. Search then looks only inside those scans. Tap the tag again to see all scans.
+
+## Find text inside a scan
+
+1. Open a scan, tap **⋯** and choose **Find in scan**.
+2. Type a word. The find bar shows how many matches there are.
+3. Use the next and previous buttons to jump from match to match, across all pages. Each match is highlighted on the page.
+4. Close the find bar when you are done.
+
+![Find in scan: the find bar with the match count and a highlighted match on the page](shots/07-find.png)
 
 ## Share or export
 
@@ -103,6 +116,17 @@ You can also add a link to the app when you share. This is optional.
 
 With one scan selected, these actions are free. With two or more, they need Premium.
 
+## Reorder or delete pages
+
+1. Open a scan, tap **⋯** and choose **Edit pages**.
+2. Move a page earlier or later in the list.
+3. Tap **Delete** on a page to remove it. The last page cannot be deleted; delete the scan instead.
+4. Tap **Save**. If you deleted pages, the app asks once before it saves.
+
+Each page keeps its text, so search still finds it.
+
+![Edit pages: page thumbnails with move and Delete buttons](shots/08-edit-pages.png)
+
 ## Rename, tag and delete
 
 1. Open a scan and tap **⋯**.
@@ -124,7 +148,8 @@ With one scan selected, these actions are free. With two or more, they need Prem
 3. Under **Text language (OCR)**, pick the script of your documents. **Latin** covers English, Spanish, French, German, Indonesian and more. Chinese, Japanese and Korean are free too, and so are Hindi and other Devanagari text on Android. The app suggests the one your phone's language uses.
 4. Tap **App language** to use the app in a different language from your phone.
 5. Choose **Image quality** (Balanced or Full) and the **Theme** (System, Light or Dark).
-6. Tap **More apps from us** to see other apps from the same developer.
+6. Tap **How to use** to open this step-by-step guide.
+7. Tap **More apps from us** to see other apps from the same developer.
 
 ![Settings: Premium, App lock, Text language (OCR) and Image quality](shots/06-settings.png)
 

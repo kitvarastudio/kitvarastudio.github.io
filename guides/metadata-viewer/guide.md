@@ -6,7 +6,7 @@ project: metadata-viewer
 package: io.github.varian1.photometadataviewer
 version: 1.0
 updated: 2026-12-02
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/photo-metadata-viewer.html
 ---
 
 ## What it does
@@ -76,4 +76,4 @@ Go to **Privacy and permissions**, then **Ad privacy choices**. This option appe
 
 ## Privacy
 
-Your photos and their metadata stay on your device and are never sent to the ad service. The free version shows ads from Google AdMob, and the **Privacy and permissions** screen in the app explains every permission.
+Your photos and their metadata stay on your device and are never sent to the ad service. The free version shows ads from Google AdMob, and the **Privacy and permissions** screen in the app explains every permission. Read the full [privacy policy](https://kitvarastudio.github.io/privacy/photo-metadata-viewer.html).

@@ -6,7 +6,7 @@ project: internet-speed-test
 package: io.github.varian1.speedtest
 version: 0.1.0
 updated: 2026-11-25
-privacy: 
+privacy: https://kitvarastudio.github.io/privacy/internet-speed-test.html
 ---
 
 ## What it does
@@ -82,4 +82,4 @@ The free version keeps your most recent tests. Premium keeps your full history.
 
 ## Privacy
 
-Your results and settings stay on your device. The test uses a public test server that can see your IP address. The free version shows ads from Google AdMob, which may use device identifiers, approximate location and app interactions. Where available, you can change your ad choices in Settings.
+Your results and settings stay on your device. The test uses a public test server that can see your IP address. The free version shows ads from Google AdMob, which may use device identifiers, approximate location and app interactions. Where available, you can change your ad choices in Settings. Read the [privacy policy](https://kitvarastudio.github.io/privacy/internet-speed-test.html).

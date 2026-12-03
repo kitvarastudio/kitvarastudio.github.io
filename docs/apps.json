@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T15:47:36.337Z",
+  "updated": "2026-12-03T12:59:45.955Z",
   "languages": [
     "en",
     "id",
@@ -55,7 +55,7 @@
         "id": "Pindai dokumen jadi teks yang bisa diedit. Cari, salin, bagikan sebagai PDF.",
         "es": "Escanea documentos a texto editable en tu móvil. Busca, copia y comparte en PDF.",
         "pt": "Transforme papel em texto editável no celular. Pesquise, copie e envie em PDF.",
-        "fr": "Numérisez des documents en texte modifiable, sur l'appareil. Recherche et PDF.",
+        "fr": "Numérisez vos documents en texte modifiable, sans internet. Recherche et PDF.",
         "de": "Dokumente auf dem Gerät in Text scannen. Suchen, kopieren, als PDF teilen.",
         "it": "Da carta a testo modificabile sul telefono. Cerca, copia e condividi in PDF.",
         "nl": "Scan documenten naar bewerkbare tekst, offline. Zoek, kopieer en deel als PDF.",

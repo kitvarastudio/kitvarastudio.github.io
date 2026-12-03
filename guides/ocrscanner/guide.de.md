@@ -4,8 +4,8 @@ name: OCRScanner
 tagline: Dokumente auf dem Gerät in Text scannen. Suchen, kopieren, als PDF teilen.
 project: OCRScanner
 package: io.github.varian1.ocrscanner
-version: 1.2.0
-updated: 2026-11-21
+version: 1.2.8
+updated: 2026-12-02
 privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
@@ -15,8 +15,8 @@ OCRScanner fotografiert eine Papierseite, richtet sie gerade aus und liest den T
 
 - Die Texterkennung läuft auf Ihrem Gerät und funktioniert ohne Internet.
 - Kein Konto nötig. Ihre Scans bleiben auf Ihrem Smartphone und werden nie hochgeladen.
-- Importieren Sie ein PDF oder teilen Sie unter Android Bilder aus anderen Apps.
-- Kostenlos mit Werbung. Ein einmaliger Kauf von Premium entfernt die Werbung und bringt weitere Sprachen.
+- Importieren Sie ein PDF oder teilen Sie Bilder aus anderen Apps.
+- Kostenlos mit Werbung. Ein einmaliger Kauf von Premium entfernt die Werbung und bringt Werkzeuge, um mit mehreren Scans gleichzeitig zu arbeiten.
 
 ## Erste Schritte
 
@@ -26,9 +26,11 @@ OCRScanner fotografiert eine Papierseite, richtet sie gerade aus und liest den T
 
 ![Die Liste Scans mit den Schaltflächen Scan und Import](shots/01-home.png)
 
+Um schneller zu starten, halten Sie das App-Symbol gedrückt und wählen **Scan** oder **Import PDF**. Ist **App lock** aktiv, entsperren Sie zuerst die App. Wenn noch ungespeicherte Seiten geöffnet sind, fragt die App nach, bevor sie diese ersetzt.
+
 ## Eine Seite scannen
 
-1. Tippen Sie auf **Scan** und richten Sie die Kamera auf die Seite. Tippen Sie auf den Auslöser, um das Foto aufzunehmen.
+1. Tippen Sie auf **Scan** und richten Sie die Kamera auf die Seite. Ein Rahmen zeigt die Seitenränder, die die App findet. Tippen Sie auf den Auslöser, um das Foto aufzunehmen.
 2. Auf **Review** werden die Seitenränder automatisch erkannt. Ziehen Sie eine blaue Ecke, wenn ein Rand nicht stimmt, oder tippen Sie auf **Full page**, um das ganze Foto zu behalten.
 3. Wählen Sie einen Filter, um die Seite zu verbessern: **Original**, **Magic**, **Gray** oder **B&W**.
 4. Tippen Sie auf **Rotate 90°**, wenn die Seite quer liegt, oder auf **Retake**, um sie neu zu fotografieren.
@@ -36,7 +38,7 @@ OCRScanner fotografiert eine Papierseite, richtet sie gerade aus und liest den T
 
 ![Der Bildschirm Review mit den Seitenecken, den Filtern und der Schaltfläche Recognize text](shots/02-review.png)
 
-Um mehrere Seiten in einem Dokument zu scannen, öffnen Sie den Scan später, tippen auf **⋯** und wählen **Add pages**.
+Um mehrere Seiten in einem Dokument zu scannen, öffnen Sie den Scan später, tippen auf **⋯** und wählen **Add pages**. Die neuen Seiten werden in der Textsprache des Scans gelesen.
 
 ## Ein PDF importieren
 
@@ -46,13 +48,18 @@ OCRScanner liest bis zu 20 Seiten eines PDFs, mit Premium bis zu 50. Jede Seite 
 2. Prüfen Sie die Seiten auf **Review**. Ist das PDF länger als das Limit, zeigt Review an, wie viele Seiten ausgelassen wurden.
 3. Tippen Sie auf **Recognize text**.
 
+Wenn Sie ohne Premium mehrere PDFs auswählen, wird nur das erste importiert, und Review weist Sie darauf hin.
+
+Mit Premium können Sie bis zu 10 PDFs auf einmal auswählen. Jedes PDF wird zu einem eigenen Scan, benannt nach seiner Datei, und ohne den Schritt Review gelesen. Ein PDF, das sich nicht lesen lässt, wird übersprungen und am Ende des Imports mit Namen aufgelistet.
+
 ## Bilder aus anderen Apps teilen
 
-Das funktioniert unter Android.
+Das funktioniert unter Android und auf dem iPhone.
 
 1. Wählen Sie in Ihrer Galerie oder einer anderen App bis zu 20 Bilder aus und tippen Sie auf Teilen.
 2. Wählen Sie OCRScanner.
-3. Entsperren Sie die App, falls **App lock** aktiv ist. Die Bilder öffnen sich auf **Review** als neuer Scan.
+3. Auf dem iPhone werden die Bilder gespeichert, und Sie werden gefragt, ob OCRScanner geöffnet werden soll. Sie öffnen sich beim nächsten Start der App.
+4. Entsperren Sie die App, falls **App lock** aktiv ist. Die Bilder öffnen sich auf **Review** als neuer Scan.
 
 Wenn noch ungespeicherte Seiten geöffnet sind, fragt die App nach, bevor sie diese ersetzt.
 
@@ -66,6 +73,8 @@ Wenn noch ungespeicherte Seiten geöffnet sind, fragt die App nach, bevor sie di
 
 ![Der Bildschirm Result: oben die Seite, darunter der erkannte Text, mit Edit, Copy, Share und Save](shots/03-result.png)
 
+Um den Text als Absätze statt als einzelne Zeilen zu kopieren und zu teilen, schalten Sie in den Einstellungen den Schalter für Absätze ein. Copy und Share verbinden dann die Zeilen jedes Absatzes. Die Textdatei, das PDF und Ihr gespeicherter Text bleiben unverändert.
+
 ## Einen Scan über seinen Text finden
 
 1. Tippen Sie auf **Scans** auf **Search text in your scans**.
@@ -75,6 +84,15 @@ Wenn noch ungespeicherte Seiten geöffnet sind, fragt die App nach, bevor sie di
 ![Die Suche nach dem Wort „lighting“ findet den Scan, der es enthält](shots/04-search.png)
 
 Um nur die Scans mit einem bestimmten Tag zu sehen, tippen Sie unter dem Suchfeld auf diesen Tag. Die Suche durchsucht dann nur diese Scans. Tippen Sie den Tag noch einmal an, um wieder alle Scans zu sehen.
+
+## Text in einem Scan finden
+
+1. Öffnen Sie einen Scan, tippen Sie auf **⋯** und wählen Sie **Find in scan**.
+2. Geben Sie ein Wort ein. Die Suchleiste zeigt, wie viele Treffer es gibt.
+3. Mit den Schaltflächen für Weiter und Zurück springen Sie von Treffer zu Treffer, über alle Seiten hinweg. Jeder Treffer ist auf der Seite markiert.
+4. Schließen Sie die Suchleiste, wenn Sie fertig sind.
+
+![Find in scan: die Suchleiste mit der Trefferzahl und einem markierten Treffer auf der Seite](shots/07-find.png)
 
 ## Teilen oder exportieren
 
@@ -86,6 +104,28 @@ Um nur die Scans mit einem bestimmten Tag zu sehen, tippen Sie unter dem Suchfel
 3. Wählen Sie die App, an die Sie die Datei senden möchten.
 
 ![Das Fenster zum Teilen oder Exportieren mit PDF, Text file und Page image](shots/05-share.png)
+
+Beim Teilen können Sie auch einen Link zur App hinzufügen. Das ist optional.
+
+## Mit mehreren Scans gleichzeitig arbeiten
+
+1. Wählen Sie auf **Scans** die gewünschten Scans aus. Sie werden in der Reihenfolge verwendet, in der Sie sie auswählen.
+2. Tippen Sie auf **Export** und wählen Sie **PDF**, **Text file** oder **Page images**. Zwei oder mehr Scans landen in einem PDF oder einer Textdatei.
+3. Oder tippen Sie auf **⋯** und wählen Sie **Combine into one scan**. Wählen Sie dann **Keep the originals** oder **Delete the originals**.
+4. Oder tippen Sie auf **Recognize text again**, wählen Sie eine Textsprache und bestätigen Sie. Von Ihnen bearbeiteter Text wird dabei ersetzt.
+
+Mit einem ausgewählten Scan sind diese Aktionen kostenlos. Bei zwei oder mehr brauchen Sie Premium.
+
+## Seiten umsortieren oder löschen
+
+1. Öffnen Sie einen Scan, tippen Sie auf **⋯** und wählen Sie **Edit pages**.
+2. Verschieben Sie eine Seite in der Liste nach vorn oder nach hinten.
+3. Tippen Sie bei einer Seite auf **Delete**, um sie zu entfernen. Die letzte Seite lässt sich nicht löschen. Löschen Sie stattdessen den Scan.
+4. Tippen Sie auf **Save**. Wenn Sie Seiten gelöscht haben, fragt die App vor dem Speichern einmal nach.
+
+Jede Seite behält ihren Text, die Suche findet sie also weiterhin.
+
+![Edit pages: Seitenminiaturen mit Schaltflächen zum Verschieben und Delete](shots/08-edit-pages.png)
 
 ## Umbenennen, taggen und löschen
 
@@ -105,9 +145,11 @@ Um nur die Scans mit einem bestimmten Tag zu sehen, tippen Sie unter dem Suchfel
 
 1. Tippen Sie auf **Scans** oben rechts auf das Einstellungssymbol.
 2. Schalten Sie **App lock** ein, damit vor dem Öffnen Ihrer Scans Fingerabdruck, Gesicht oder Bildschirmsperre verlangt wird.
-3. Wählen Sie unter **Text language (OCR)** die Schrift Ihrer Dokumente. **Latin** umfasst unter anderem Englisch, Spanisch, Französisch, Deutsch und Indonesisch. Die App schlägt die Schrift vor, die zur Sprache Ihres Smartphones passt.
+3. Wählen Sie unter **Text language (OCR)** die Schrift Ihrer Dokumente. **Latin** umfasst unter anderem Englisch, Spanisch, Französisch, Deutsch und Indonesisch. Auch Chinesisch, Japanisch und Koreanisch sind kostenlos, ebenso Hindi und andere Devanagari-Schrift unter Android. Die App schlägt die Schrift vor, die zur Sprache Ihres Smartphones passt.
 4. Tippen Sie auf **App language**, um die App in einer anderen Sprache als Ihr Smartphone zu nutzen.
 5. Wählen Sie **Image quality** (Balanced oder Full) und das **Theme** (System, Light oder Dark).
+6. Tippen Sie auf **How to use**, um diese Schritt-für-Schritt-Anleitung zu öffnen.
+7. Tippen Sie auf **More apps from us**, um weitere Apps desselben Entwicklers zu sehen.
 
 ![Settings: Premium, App lock, Text language (OCR) und Image quality](shots/06-settings.png)
 
@@ -116,9 +158,12 @@ Um nur die Scans mit einem bestimmten Tag zu sehen, tippen Sie unter dem Suchfel
 Premium ist eine einmalige Zahlung, kein Abo. Öffnen Sie **Settings** und tippen Sie auf **See Premium**. Premium bringt Ihnen:
 
 - Keine Werbung.
-- Chinesischen, japanischen und koreanischen Text sowie unter Android Hindi und andere Devanagari-Schrift.
 - Das Zusammenführen mehrerer Scans in einem PDF oder einer Textdatei.
+- Das Kombinieren mehrerer Scans zu einem Scan.
 - Den Import längerer PDFs: bis zu 50 statt 20 Seiten.
+- Den Import von bis zu 10 PDFs auf einmal.
+- Das gleichzeitige Senden der Seitenbilder mehrerer Scans.
+- Das gleichzeitige erneute Lesen mehrerer Scans in einer Textsprache.
 
 Wenn Sie Premium schon früher gekauft haben, tippen Sie auf dem Premium-Bildschirm auf **Restore purchase**.
 
@@ -135,6 +180,9 @@ Nehmen Sie das Foto bei gutem Licht und mit flach liegender Seite noch einmal au
 
 **Kann die App Handschrift lesen?**
 Sie ist für gedruckten Text gemacht. Handschrift wird oft falsch gelesen.
+
+**Welche Sprachen kann die App lesen?**
+Gedruckten Text in Sprachen mit lateinischer Schrift, Chinesisch, Japanisch und Koreanisch sowie unter Android Hindi und andere Devanagari-Schrift. Alle sind kostenlos.
 
 ## Datenschutz
 

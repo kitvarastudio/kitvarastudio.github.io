@@ -4,8 +4,8 @@ name: OCRScanner
 tagline: Pindai dokumen jadi teks yang bisa diedit. Cari, salin, bagikan sebagai PDF.
 project: OCRScanner
 package: io.github.varian1.ocrscanner
-version: 1.2.0
-updated: 2026-11-21
+version: 1.2.8
+updated: 2026-12-02
 privacy: https://kitvarastudio.github.io/privacy/ocrscanner.html
 ---
 
@@ -15,8 +15,8 @@ OCRScanner memotret halaman kertas, meluruskannya, lalu membaca teksnya langsung
 
 - Pengenalan teks berjalan di perangkat Anda dan tidak butuh internet.
 - Tanpa akun. Hasil pindai tetap di ponsel Anda dan tidak pernah diunggah.
-- Impor PDF, atau bagikan gambar dari aplikasi lain di Android.
-- Gratis dengan iklan. Pembelian Premium sekali bayar menghapus iklan dan menambah bahasa.
+- Impor PDF, atau bagikan gambar dari aplikasi lain.
+- Gratis dengan iklan. Pembelian Premium sekali bayar menghapus iklan dan menambah alat untuk mengolah beberapa hasil pindai sekaligus.
 
 ## Mulai menggunakan
 
@@ -26,9 +26,11 @@ OCRScanner memotret halaman kertas, meluruskannya, lalu membaca teksnya langsung
 
 ![Daftar Scans dengan tombol Scan dan Import](shots/01-home.png)
 
+Agar lebih cepat, tekan lama ikon aplikasi lalu pilih **Scan** atau **Import PDF**. Jika **App lock** aktif, buka kunci aplikasi terlebih dahulu. Jika ada halaman yang belum disimpan, aplikasi akan bertanya dulu sebelum menggantinya.
+
 ## Pindai satu halaman
 
-1. Ketuk **Scan** dan arahkan kamera ke halaman. Ketuk tombol rana untuk mengambil foto.
+1. Ketuk **Scan** dan arahkan kamera ke halaman. Garis tepi menunjukkan tepi halaman yang dikenali aplikasi. Ketuk tombol rana untuk mengambil foto.
 2. Di **Review**, tepi halaman dikenali otomatis. Seret sudut biru jika ada tepi yang meleset, atau ketuk **Full page** untuk memakai seluruh foto.
 3. Pilih filter untuk membersihkan halaman: **Original**, **Magic**, **Gray**, atau **B&W**.
 4. Ketuk **Rotate 90°** jika halaman miring ke samping, atau **Retake** untuk memotret ulang.
@@ -36,7 +38,7 @@ OCRScanner memotret halaman kertas, meluruskannya, lalu membaca teksnya langsung
 
 ![Layar Review dengan sudut halaman, filter, dan tombol Recognize text](shots/02-review.png)
 
-Untuk memindai beberapa halaman menjadi satu dokumen, buka hasil pindai nanti, ketuk **⋯**, lalu pilih **Add pages**.
+Untuk memindai beberapa halaman menjadi satu dokumen, buka hasil pindai nanti, ketuk **⋯**, lalu pilih **Add pages**. Halaman baru dibaca dalam bahasa teks milik hasil pindai tersebut.
 
 ## Impor PDF
 
@@ -46,13 +48,18 @@ OCRScanner membaca hingga 20 halaman dari satu PDF, atau 50 halaman dengan Premi
 2. Di **Review**, periksa halamannya. Jika PDF melebihi batas, Review memberi tahu berapa halaman yang tidak disertakan.
 3. Ketuk **Recognize text**.
 
+Jika Anda memilih beberapa PDF tanpa Premium, hanya yang pertama yang diimpor, dan Review memberi tahu Anda.
+
+Dengan Premium, Anda bisa memilih hingga 10 PDF sekaligus. Setiap PDF menjadi hasil pindai tersendiri, diberi nama sesuai nama file-nya, dan dibaca tanpa langkah Review. PDF yang tidak bisa dibaca dilewati dan disebutkan namanya setelah impor selesai.
+
 ## Bagikan gambar dari aplikasi lain
 
-Fitur ini tersedia di Android.
+Fitur ini tersedia di Android dan iPhone.
 
 1. Di galeri atau aplikasi lain, pilih hingga 20 gambar lalu ketuk bagikan.
 2. Pilih OCRScanner.
-3. Buka kunci aplikasi jika **App lock** aktif. Gambar terbuka di **Review** sebagai hasil pindai baru.
+3. Di iPhone, gambar disimpan dan Anda diminta membuka OCRScanner. Gambar akan terbuka saat Anda membuka aplikasi berikutnya.
+4. Buka kunci aplikasi jika **App lock** aktif. Gambar terbuka di **Review** sebagai hasil pindai baru.
 
 Jika ada halaman yang belum disimpan, aplikasi akan bertanya dulu sebelum menggantinya.
 
@@ -66,6 +73,8 @@ Jika ada halaman yang belum disimpan, aplikasi akan bertanya dulu sebelum mengga
 
 ![Layar Result: halaman di atas, teks hasil pengenalan di bawah, dengan Edit, Copy, Share, dan Save](shots/03-result.png)
 
+Untuk menyalin dan membagikan teks per paragraf, bukan per baris, aktifkan sakelar paragraf di Settings. Copy dan Share lalu menggabungkan baris-baris dalam setiap paragraf. File teks, PDF, dan teks tersimpan Anda tidak berubah.
+
 ## Cari hasil pindai lewat teksnya
 
 1. Di **Scans**, ketuk **Search text in your scans**.
@@ -75,6 +84,15 @@ Jika ada halaman yang belum disimpan, aplikasi akan bertanya dulu sebelum mengga
 ![Mencari kata "lighting" menemukan hasil pindai yang memuatnya](shots/04-search.png)
 
 Untuk melihat hanya hasil pindai dengan satu tag, ketuk tag itu di bawah kolom pencarian. Pencarian lalu hanya mencari di dalam hasil pindai tersebut. Ketuk tag itu lagi untuk melihat semua hasil pindai.
+
+## Cari teks di dalam satu hasil pindai
+
+1. Buka hasil pindai, ketuk **⋯**, lalu pilih **Find in scan**.
+2. Ketik sebuah kata. Bilah pencarian menunjukkan jumlah yang cocok.
+3. Gunakan tombol berikutnya dan sebelumnya untuk berpindah antar kecocokan di semua halaman. Setiap kecocokan disorot di halaman.
+4. Tutup bilah pencarian jika sudah selesai.
+
+![Find in scan: bilah pencarian dengan jumlah kecocokan dan satu kecocokan yang disorot di halaman](shots/07-find.png)
 
 ## Bagikan atau ekspor
 
@@ -86,6 +104,28 @@ Untuk melihat hanya hasil pindai dengan satu tag, ketuk tag itu di bawah kolom p
 3. Pilih aplikasi tujuan pengiriman.
 
 ![Lembar bagikan atau ekspor dengan PDF, Text file, dan Page image](shots/05-share.png)
+
+Anda juga bisa menambahkan tautan ke aplikasi saat membagikan. Ini bersifat opsional.
+
+## Olah beberapa hasil pindai sekaligus
+
+1. Di **Scans**, pilih hasil pindai yang Anda inginkan. Urutannya mengikuti urutan pilihan Anda.
+2. Ketuk **Export** lalu pilih **PDF**, **Text file**, atau **Page images**. Dua hasil pindai atau lebih masuk ke satu PDF atau file teks.
+3. Atau ketuk **⋯** lalu pilih **Combine into one scan**. Setelah itu pilih **Keep the originals** atau **Delete the originals**.
+4. Atau ketuk **Recognize text again**, pilih satu bahasa teks, lalu konfirmasi. Teks yang sudah Anda edit akan diganti.
+
+Dengan satu hasil pindai terpilih, tindakan ini gratis. Dengan dua atau lebih, diperlukan Premium.
+
+## Ubah urutan atau hapus halaman
+
+1. Buka hasil pindai, ketuk **⋯**, lalu pilih **Edit pages**.
+2. Pindahkan halaman ke posisi lebih awal atau lebih akhir dalam daftar.
+3. Ketuk **Delete** pada halaman untuk menghapusnya. Halaman terakhir tidak bisa dihapus; hapus hasil pindainya saja.
+4. Ketuk **Save**. Jika Anda menghapus halaman, aplikasi bertanya sekali sebelum menyimpan.
+
+Setiap halaman tetap menyimpan teksnya, jadi pencarian tetap bisa menemukannya.
+
+![Edit pages: gambar mini halaman dengan tombol pindah dan Delete](shots/08-edit-pages.png)
 
 ## Ganti nama, beri tag, dan hapus
 
@@ -105,9 +145,11 @@ Untuk melihat hanya hasil pindai dengan satu tag, ketuk tag itu di bawah kolom p
 
 1. Di **Scans**, ketuk ikon pengaturan di pojok kanan atas.
 2. Aktifkan **App lock** agar sidik jari, wajah, atau kunci layar diminta sebelum hasil pindai terbuka.
-3. Di **Text language (OCR)**, pilih aksara dokumen Anda. **Latin** mencakup bahasa Inggris, Spanyol, Prancis, Jerman, Indonesia, dan lainnya. Aplikasi menyarankan pilihan yang sesuai dengan bahasa ponsel Anda.
+3. Di **Text language (OCR)**, pilih aksara dokumen Anda. **Latin** mencakup bahasa Inggris, Spanyol, Prancis, Jerman, Indonesia, dan lainnya. Bahasa Mandarin, Jepang, dan Korea juga gratis, begitu pula Hindi dan teks Devanagari lainnya di Android. Aplikasi menyarankan pilihan yang sesuai dengan bahasa ponsel Anda.
 4. Ketuk **App language** untuk memakai aplikasi dalam bahasa yang berbeda dari bahasa ponsel Anda.
 5. Pilih **Image quality** (Balanced atau Full) dan **Theme** (System, Light, atau Dark).
+6. Ketuk **How to use** untuk membuka panduan langkah demi langkah ini.
+7. Ketuk **More apps from us** untuk melihat aplikasi lain dari pengembang yang sama.
 
 ![Pengaturan: Premium, App lock, Text language (OCR), dan Image quality](shots/06-settings.png)
 
@@ -116,9 +158,12 @@ Untuk melihat hanya hasil pindai dengan satu tag, ketuk tag itu di bawah kolom p
 Premium adalah sekali bayar, bukan langganan. Buka **Settings** dan ketuk **See Premium**. Premium memberi Anda:
 
 - Tanpa iklan.
-- Teks Mandarin, Jepang, dan Korea, serta Hindi dan teks Devanagari lainnya di Android.
 - Menggabungkan beberapa hasil pindai menjadi satu PDF atau file teks.
+- Menyatukan beberapa hasil pindai menjadi satu hasil pindai.
 - Impor PDF yang lebih panjang: hingga 50 halaman, bukan 20.
+- Impor hingga 10 PDF sekaligus.
+- Mengirim gambar halaman dari beberapa hasil pindai sekaligus.
+- Membaca ulang beberapa hasil pindai sekaligus dalam satu bahasa teks.
 
 Jika Anda pernah membeli Premium, ketuk **Restore purchase** di layar Premium.
 
@@ -135,6 +180,9 @@ Foto ulang di tempat yang terang dengan halaman terletak rata, coba filter **Mag
 
 **Apakah bisa membaca tulisan tangan?**
 Aplikasi ini dibuat untuk teks cetak. Tulisan tangan sering terbaca salah.
+
+**Bahasa apa saja yang bisa dibaca?**
+Teks cetak dalam bahasa beraksara Latin, Mandarin, Jepang, dan Korea, serta Hindi dan teks Devanagari lainnya di Android. Semuanya gratis.
 
 ## Privasi
 
