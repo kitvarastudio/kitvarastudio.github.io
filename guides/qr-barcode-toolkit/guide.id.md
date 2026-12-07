@@ -5,7 +5,7 @@ tagline: Pindai dan buat kode QR & barcode. Privat, di perangkat, riwayat dan ek
 project: QRBarcode and toolkit
 package: com.varian1.qrtoolkit
 version: 1.0.0
-updated: 2026-11-21
+updated: 2026-11-25
 privacy: https://kitvarastudio.github.io/privacy/qr-barcode-toolkit.html
 ---
 
@@ -34,6 +34,7 @@ QR & Barcode Toolkit memindai kode QR dan barcode lewat kamera atau dari foto, l
 4. Di tempat gelap, ketuk tombol senter. Untuk membaca kode dari foto, ketuk tombol gambar lalu pilih fotonya.
 5. **Scan Result** terbuka saat kode terbaca. Layar ini menampilkan jenis isinya, seperti **Website**, **Wi-Fi**, **Contact**, atau **Product**.
 6. Ketuk **Copy content** atau **Share as text**, atau ketuk **Scan another** untuk kembali ke kamera.
+7. Untuk membuat kode baru dari hasil ini, ketuk **Edit / reuse**. **Create** terbuka dengan kolom yang sudah terisi. Ubah seperlunya lalu simpan kode barunya.
 
 ![Pemindai dengan tombol pilihan QR Code dan Barcode, bingkai, serta tombol gambar dan senter](shots/06-scan.png)
 
@@ -71,7 +72,7 @@ Opsi yang bergembok adalah bagian dari Premium.
 ## Membuat barcode
 
 1. Ketuk **Create** lalu pilih **Barcode**.
-2. Di bawah **Format**, pilih **EAN-13**, **EAN-8**, **UPC-A**, **Code 128**, **Code 39**, atau **ITF-14**.
+2. Di bawah **Format**, pilih **EAN-13**, **EAN-8**, **UPC-A**, **UPC-E**, **Code 128**, **Code 39**, **Code 93**, **Codabar**, atau **ITF-14**.
 3. Ketik **Value**. Teks di bawah kolom menjelaskan isian yang diterima format tersebut. Untuk kode produk, aplikasi menambahkan digit pemeriksa jika Anda tidak mengisinya.
 4. Isi **Title (optional)** jika Anda ingin memberinya nama.
 5. Ketuk **Save to history**, **Share**, atau **Save image**.
@@ -96,6 +97,7 @@ Opsi yang bergembok adalah bagian dari Premium.
 4. Nyalakan **Keep Wi-Fi passwords in history** hanya jika Anda ingin kata sandi disimpan. Pengaturan ini mati secara default.
 5. Ketuk **Language** untuk memilih bahasa aplikasi. Secara default, aplikasi mengikuti bahasa ponsel Anda.
 6. Ketuk **Clear all history** lalu **Delete all** untuk menghapus semua kode yang dipindai dan dibuat, termasuk favorit.
+7. Di bawah **About**, ketuk **More apps from us** untuk melihat aplikasi lain dari pembuat yang sama.
 
 ![Settings dengan bagian Preferences, Privacy, dan About](shots/08-settings.png)
 

@@ -5,7 +5,7 @@ tagline: See the EXIF data and GPS location in your photos, then share a clean c
 project: metadata-viewer
 package: io.github.varian1.photometadataviewer
 version: 1.0
-updated: 2026-12-02
+updated: 2026-12-07
 privacy: https://kitvarastudio.github.io/privacy/photo-metadata-viewer.html
 ---
 
@@ -41,7 +41,7 @@ Fields the photo does not contain are shown as **Not available**.
 
 1. Open a photo in the app.
 2. Make a clean copy. The app removes camera details, location, comments and thumbnails, and checks the copy before it offers it to you.
-3. Share the clean copy with any app.
+3. Tap **Share** to send the clean copy to any app, or **Save to Photos** or **Save to Files** to keep it.
 
 Your original photo stays unchanged. JPEG, PNG and WebP copies are not recompressed, so the picture looks the same. HEIC photos are saved as JPEG copies. Only the colour profile is kept, so colours look the same.
 
@@ -49,13 +49,12 @@ Your original photo stays unchanged. JPEG, PNG and WebP copies are not recompres
 
 ## Premium
 
-The free version shows all metadata and makes up to 3 clean copies a day, with ads.
+The free version shows all metadata and makes up to 3 clean copies a day, with ads. You can share and save every copy.
 
 Pro is a one-time purchase, not a subscription. It adds:
 
 - No ads
 - Unlimited clean copies
-- Saving clean copies to Photos and Files
 
 ## Questions
 

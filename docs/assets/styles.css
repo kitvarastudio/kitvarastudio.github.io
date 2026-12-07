@@ -52,7 +52,7 @@ picture { display: contents; } /* the WebP wrapper: its img sizes as if the wrap
 .card-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-head { display: flex; align-items: center; gap: 12px; }
 .icon { width: 48px; height: 48px; border-radius: 11px; flex: none; background: var(--soft); }
-.card h2 { font-size: 19px; line-height: 1.25; margin: 0; }
+.card h3 { font-size: 19px; line-height: 1.25; margin: 0; }
 .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: auto; padding-top: 6px; }
 
@@ -84,6 +84,9 @@ picture { display: contents; } /* the WebP wrapper: its img sizes as if the wrap
 
 .more h2 { font-size: 22px; margin: 0; }
 .more .grid { padding-top: 16px; }
+/* Landing page: the apps on Google Play, then the ones coming soon, each under its heading. */
+.group h2 { font-size: 22px; margin: 8px 0 0; }
+.group .grid { padding: 16px 0 40px; }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14.5px; }
 footer p { margin: 4px 0; }
@@ -264,7 +267,13 @@ footer a { display: inline-block; padding: 3px 0; }
   .card-body { min-width: 0; padding: 12px; gap: 8px; }
   .card-head { gap: 10px; }
   .card .icon { width: 40px; height: 40px; border-radius: 9px; }
-  .card h2 { font-size: 17px; }
+  .card h3 { font-size: 17px; }
   .card p { font-size: 15px; }
   .card .actions .btn { min-height: 40px; }
+}
+/* Wider than a phone: the card's two buttons stay side by side; a long label wraps inside its button instead. */
+@media (min-width: 561px) {
+  .card .actions { flex-wrap: nowrap; }
+  .card .actions .btn { flex: 1 1 0; min-width: 0; padding: 4px 12px; line-height: 1.2; text-wrap: balance; }
+  .card .actions .btn.quiet { flex: none; max-width: 50%; }
 }

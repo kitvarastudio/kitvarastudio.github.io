@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T13:24:22.966Z",
+  "updated": "2026-12-07T01:15:46.616Z",
   "languages": [
     "en",
     "id",
@@ -60,11 +60,11 @@
         "it": "Da carta a testo modificabile sul telefono. Cerca, copia e condividi in PDF.",
         "nl": "Scan documenten naar bewerkbare tekst, offline. Zoek, kopieer en deel als PDF.",
         "tr": "Belgeleri cihazında düzenlenebilir metne çevir. Ara, kopyala, PDF olarak paylaş.",
-        "vi": "Quét tài liệu thành văn bản chỉnh sửa được trên máy. Tìm, sao chép, chia sẻ PDF.",
+        "vi": "Quét tài liệu thành văn bản sửa được ngay trên máy. Tìm kiếm, sao chép, chia sẻ PDF.",
         "th": "สแกนเอกสารเป็นข้อความแก้ไขได้บนเครื่อง ค้นหา คัดลอก และแชร์เป็น PDF",
         "ms": "Imbas dokumen jadi teks boleh edit di telefon. Cari, salin, kongsi sebagai PDF.",
         "tl": "I-scan ang dokumento at gawing text na puwedeng i-edit. Hanapin, kopyahin.",
-        "hi": "दस्तावेज़ को फ़ोन पर एडिट होने वाले टेक्स्ट में बदलें। खोजें, कॉपी करें।",
+        "hi": "दस्तावेज़ को फ़ोन पर एडिट होने वाले टेक्स्ट में बदलें। खोजें, कॉपी करें, PDF बनाएँ।",
         "ar": "امسح المستندات إلى نص قابل للتحرير على جهازك، وابحث وانسخ وشارك بصيغة PDF.",
         "ru": "Сканируйте документы в редактируемый текст на устройстве. Поиск и PDF.",
         "ja": "書類を端末内で編集できる文字にスキャン。検索・コピー・PDF共有ができます。",
