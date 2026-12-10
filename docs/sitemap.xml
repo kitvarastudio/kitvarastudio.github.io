@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kitvarastudio.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/qr-barcode-toolkit/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/photo-image-toolkit/</loc><lastmod>2026-11-25</lastmod></url>
@@ -15,8 +15,9 @@
   <url><loc>https://kitvarastudio.github.io/file-converter/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/internet-speed-test/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/metadata-viewer/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/storage-analyzer/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/wifi-analyzer/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/id/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/id/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/id/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/id/qr-barcode-toolkit/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/id/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -27,7 +28,7 @@
   <url><loc>https://kitvarastudio.github.io/id/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/id/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/id/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/es/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/es/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/es/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/es/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/es/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -38,7 +39,7 @@
   <url><loc>https://kitvarastudio.github.io/es/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/es/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/es/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/pt/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/pt/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/pt/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/pt/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/pt/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -49,7 +50,7 @@
   <url><loc>https://kitvarastudio.github.io/pt/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/pt/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/pt/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/fr/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/fr/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/fr/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/fr/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/fr/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -60,7 +61,7 @@
   <url><loc>https://kitvarastudio.github.io/fr/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/fr/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/fr/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/de/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/de/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/de/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/de/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/de/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -71,7 +72,7 @@
   <url><loc>https://kitvarastudio.github.io/de/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/de/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/de/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/it/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/it/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/it/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/it/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/it/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -82,7 +83,7 @@
   <url><loc>https://kitvarastudio.github.io/it/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/it/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/it/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/nl/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/nl/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/nl/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/nl/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/nl/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -93,7 +94,7 @@
   <url><loc>https://kitvarastudio.github.io/nl/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/nl/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/nl/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/tr/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/tr/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tr/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tr/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tr/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -104,7 +105,7 @@
   <url><loc>https://kitvarastudio.github.io/tr/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tr/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tr/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/vi/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/vi/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/vi/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/vi/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/vi/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -115,7 +116,7 @@
   <url><loc>https://kitvarastudio.github.io/vi/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/vi/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/vi/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/th/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/th/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/th/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/th/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/th/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -126,7 +127,7 @@
   <url><loc>https://kitvarastudio.github.io/th/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/th/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/th/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/ms/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/ms/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ms/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ms/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ms/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -137,7 +138,7 @@
   <url><loc>https://kitvarastudio.github.io/ms/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ms/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ms/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/tl/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/tl/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tl/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tl/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tl/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -148,7 +149,7 @@
   <url><loc>https://kitvarastudio.github.io/tl/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tl/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/tl/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/hi/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/hi/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/hi/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/hi/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/hi/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -159,7 +160,7 @@
   <url><loc>https://kitvarastudio.github.io/hi/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/hi/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/hi/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/ar/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/ar/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ar/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ar/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ar/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -170,7 +171,7 @@
   <url><loc>https://kitvarastudio.github.io/ar/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ar/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ar/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/ru/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/ru/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ru/ocrscanner/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ru/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ru/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -181,7 +182,7 @@
   <url><loc>https://kitvarastudio.github.io/ru/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ru/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ru/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/ja/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/ja/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ja/ocrscanner/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ja/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ja/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -192,7 +193,7 @@
   <url><loc>https://kitvarastudio.github.io/ja/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ja/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ja/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/ko/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/ko/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ko/ocrscanner/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ko/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ko/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
@@ -203,7 +204,7 @@
   <url><loc>https://kitvarastudio.github.io/ko/text-toolkit/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ko/currency-converter/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/ko/virtual-button/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://kitvarastudio.github.io/zh/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://kitvarastudio.github.io/zh/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/zh/ocrscanner/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/zh/qr-barcode-toolkit/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://kitvarastudio.github.io/zh/photo-image-toolkit/</loc><lastmod>2026-11-17</lastmod></url>
