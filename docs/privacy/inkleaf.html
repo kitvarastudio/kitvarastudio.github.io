@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkleaf Privacy Policy</title>
+<meta name="description" content="How the Inkleaf PDF editor handles your data.">
+<style>
+  :root {
+    --bg: #fbfbfa; --surface: #ffffff; --text: #1d1f23; --muted: #5d6470;
+    --line: #e4e6ea; --accent: #2f5bd3; --note-bg: #eef3ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121418; --surface: #1a1d23; --text: #e8eaee; --muted: #a3aab6;
+      --line: #2c313a; --accent: #8fb0ff; --note-bg: #1c2638;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 8px; }
+  h3 { font-size: 1rem; margin: 24px 0 4px; }
+  p, ul, table { margin: 0 0 14px; }
+  ul { padding-left: 1.25em; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin-bottom: 28px; }
+  .summary {
+    background: var(--note-bg); border-radius: 12px; padding: 18px 20px; margin: 0 0 8px;
+  }
+  .summary p:last-child, .summary ul:last-child { margin-bottom: 0; }
+  nav.toc { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 14px 0; margin: 28px 0 0; }
+  nav.toc ol { margin: 0; padding-left: 1.4em; columns: 2; column-gap: 28px; }
+  nav.toc li { margin-bottom: 4px; break-inside: avoid; }
+  @media (max-width: 560px) { nav.toc ol { columns: 1; } h1 { font-size: 1.6rem; } }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Inkleaf Privacy Policy</h1>
+  <p class="meta">Effective date: December 12, 2026</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong></p>
+    <ul>
+      <li>Inkleaf has no account and no server that receives your files. Your PDFs, edits, signatures and passwords stay on your device, except that Android's own backup, if it is on, may include your signatures (see <a href="#backup">Backups</a>).</li>
+      <li>The free version shows banner ads from Google AdMob. Google collects some device data to show those ads, as described below.</li>
+      <li>Inkleaf Pro removes the banner. For people who have Pro, the app does not start the ad SDK.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#who">Who we are</a></li>
+      <li><a href="#device">Data that stays on your device</a></li>
+      <li><a href="#backup">Backups</a></li>
+      <li><a href="#ads">Ads (free version)</a></li>
+      <li><a href="#purchases">Purchases</a></li>
+      <li><a href="#scan">Scanning</a></li>
+      <li><a href="#permissions">Permissions and why</a></li>
+      <li><a href="#not">What we never do</a></li>
+      <li><a href="#retention">Keeping and deleting data</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="who">1. Who we are</h2>
+  <p>This policy covers the Inkleaf app for Android ("Inkleaf", "we", "us"). Inkleaf opens, edits, signs and manages PDF files on your phone.</p>
+  <p>Inkleaf works without an account. We do not run any server that receives your files or what you do in the app. The one request the app makes to us is described in section 8.</p>
+
+  <h2 id="device">2. Data that stays on your device</h2>
+  <p>Inkleaf keeps the following on your device. Inkleaf does not send any of it to us, to Google, or to anyone else, and the ad SDK cannot see it. The one exception is Android's own backup: if it is on for your phone, it may copy some of the app's small data, including signatures, to your Google account or your new phone. See <a href="#backup">Backups</a>.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Data</th><th>How it is stored</th></tr></thead>
+    <tbody>
+      <tr><td>Your PDF files and their contents</td><td>Where you keep them. Inkleaf reads and writes them on your device only. Editing, merging, splitting, compressing, locking and unlocking all run on your phone.</td></tr>
+      <tr><td>Passwords you type to open or lock a PDF</td><td>Used for that action in memory. Inkleaf does not store them.</td></tr>
+      <tr><td>Signatures and initials you draw</td><td>In the app's private storage.</td></tr>
+      <tr><td>Starred files, recent files, bookmarks, reading positions and settings</td><td>In the app's private storage.</td></tr>
+      <tr><td>Unsaved edits (drafts)</td><td>In the app's private storage, so they can come back if the app is closed. Deleted after you save or discard.</td></tr>
+      <tr><td>Recycle bin</td><td>When you delete a file or replace one on save, the old version moves to a hidden bin folder next to it. It is removed after 30 days, or when you empty the bin.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="backup">3. Backups</h2>
+  <ul>
+    <li><strong>Backup file you make:</strong> Settings has an export that saves your starred files, recent files, bookmarks and settings (and, only if you tick it, your signatures) into a file you save where you choose. You can restore it on a new phone. It does not include your PDFs.</li>
+    <li><strong>Android's own backup:</strong> if Android backup or device-to-device transfer is on for your phone, Android may also save the app's small data (starred files, recent files, bookmarks, signatures and settings) to your Google account or to your new phone. Your PDFs are not part of it. This is handled by Google under its own privacy policy; you can turn it off in your phone's settings.</li>
+  </ul>
+
+  <h2 id="ads">4. Ads (free version)</h2>
+  <p>The free version of Inkleaf shows a banner ad on the file list, the tools tab and the reader (never while you edit or sign). You can also choose to watch a short rewarded ad to unlock one batch run. These ads are provided by <strong>Google AdMob</strong>, part of Google LLC.</p>
+  <h3>What Google may collect</h3>
+  <ul>
+    <li>Device identifiers, such as your device's advertising ID.</li>
+    <li>Your IP address, which can indicate your approximate location.</li>
+    <li>Information about how ads are shown and interacted with, such as views and taps.</li>
+    <li>Diagnostic and performance information about the ad SDK.</li>
+  </ul>
+  <p>Google uses this data to show ads, measure them, and prevent fraud. Inkleaf never gives the ad SDK your files, their names, your signatures, or anything shown inside a document.</p>
+  <p>How Google uses this data is described in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a> and in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+  <h3>Your choices</h3>
+  <ul>
+    <li><strong>Consent:</strong> if you are in the European Economic Area, the United Kingdom, Switzerland, or a region with similar rules, Inkleaf shows Google's consent message before any ads load, using Google's User Messaging Platform. You can change your choice at any time under <em>Settings → Ad privacy choices</em>. Until consent allows it, no ad is requested.</li>
+    <li><strong>Android:</strong> you can reset or delete your advertising ID in your device's settings, under <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>, depending on the device).</li>
+    <li><strong>No ads at all:</strong> Inkleaf Pro removes the banner, and the app does not start the ad SDK for people who have it.</li>
+  </ul>
+
+  <h2 id="purchases">5. Purchases</h2>
+  <p>Inkleaf Pro is offered as a monthly or yearly subscription (the yearly plan may include a free trial) or as a one-time purchase, all through Google Play. Payment is handled entirely by Google under its own privacy policy. Inkleaf never sees your payment details. It receives only the purchase status from Google Play Billing, and keeps the last known status on your device so Pro still works offline. Use <em>Settings → Restore purchases</em> after reinstalling.</p>
+  <p>After a successful save, the app may ask Google Play to show its in-app review prompt. Google decides whether to show it and handles any rating you give; Inkleaf is not told your rating.</p>
+
+  <h2 id="scan">6. Scanning</h2>
+  <p>The Scan tool uses Google's ML Kit document scanner, which is part of Google Play services. The camera screen belongs to Google's component, and the pages are processed on your device. The first time you scan, Google Play services may download the scanner module over the internet. ML Kit sends Google basic usage and performance information (such as device model, OS version and error codes) for diagnostics; it does not send your scanned images. See <a href="https://developers.google.com/ml-kit/terms" rel="noopener">ML Kit's terms</a>. Inkleaf receives the scanned page images only to make your PDF, and keeps them on your device.</p>
+
+  <h2 id="permissions">7. Permissions and why Inkleaf needs them</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>All files access (Android 11 and newer) or Storage (Android 10 and older)</td><td>To list the PDFs on your phone and SD card, open them from any folder, and save, move, rename and delete them where they are. Inkleaf looks only for PDF files. It does not read or send other files. You can use the app without it, opening files one at a time through Android's file picker.</td></tr>
+      <tr><td>Internet and network state</td><td>Used by the ad SDK and consent form (free version), Google Play's purchase system, the scanner module download, and the one request in section 8.</td></tr>
+      <tr><td>Advertising ID</td><td>Declared because the Google ads SDK can use it (free version, with consent where required). You can reset or delete it in your device settings.</td></tr>
+      <tr><td>Keep awake and foreground service</td><td>Added by the Google libraries in the app, which use them for short background work. Inkleaf runs no background service of its own.</td></tr>
+      <tr><td>Billing</td><td>To buy Inkleaf Pro through Google Play.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="not">8. What we never do</h2>
+  <ul>
+    <li>We do not sell your data.</li>
+    <li>We do not use analytics or crash-reporting services of our own.</li>
+    <li>We do not upload your PDFs, their text, your signatures or your file names anywhere.</li>
+    <li>We do not ask for your name, email address or any other contact details inside the app.</li>
+  </ul>
+  <p><strong>The one request to us.</strong> Once a day at most, the free version downloads a tiny public settings file from our website, which tells it whether ads may be shown (an "ads on or off" switch we can use if a problem with ads appears). The request carries nothing about you or your files. As with any web request, our website's host can see the IP address it came from; we do not use it to identify you.</p>
+
+  <h2 id="retention">9. Keeping and deleting data</h2>
+  <ul>
+    <li><strong>On your device:</strong> signatures, bookmarks, stars, drafts and settings stay until you delete them in the app, clear the app's storage in your device settings, or uninstall Inkleaf. The recycle bin empties itself after 30 days. Your PDFs, and any backup file you saved yourself, stay where you put them until you delete them.</li>
+    <li><strong>Ad data:</strong> data collected by Google AdMob is kept and deleted according to Google's policies. You can reset or delete your advertising ID at any time, as described in section 4.</li>
+  </ul>
+  <p>Because Inkleaf has no account and we hold no data about you on any server, there is no account to delete.</p>
+
+  <h2 id="children">10. Children</h2>
+  <p>Inkleaf is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has used the free version and you want ad data removed, contact Google or reset the device's advertising ID as described above, or contact us.</p>
+
+  <h2 id="rights">11. Your rights</h2>
+  <p>Depending on where you live (for example under the GDPR in the EU and UK, or the CCPA in California), you may have rights to access, correct or delete personal data, and to object to or limit its use. Since we do not hold personal data about you on any server, most of these requests concern the ad data Google processes; you can manage it through the choices in section 4 and through Google's own tools. You can also contact us with any request or question, and we will help.</p>
+  <p>Google may process ad data in countries other than yours, under its own safeguards.</p>
+
+  <h2 id="changes">12. Changes to this policy</h2>
+  <p>If we change this policy, we will update it on this page and change the effective date at the top. If a change affects what data leaves your device, we will also tell you in the app before it takes effect.</p>
+
+  <h2 id="contact">13. Contact</h2>
+  <p>Questions or requests about this policy: <a href="mailto:kitvarastudio@gmail.com">kitvarastudio@gmail.com</a></p>
+
+  <footer>Inkleaf Privacy Policy · Effective December 12, 2026</footer>
+</main>
+</body>
+</html>
