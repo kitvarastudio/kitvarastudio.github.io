@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Budget Privacy Policy</title>
+<!--
+  Public URL: https://kitvarastudio.github.io/privacy/wedding-budget.html
+  (must match PRIVACY_POLICY_URL in src/lib/links.ts and the Play listing).
+  Copy to ~/dev/apps/privacy/wedding-budget.html (repo kitvarastudio.github.io) and keep both identical.
+  Contact address: the Kitvara site's support address (site.json); the Play listing must show the same one.
+  Written from the code: check it again whenever data handling changes.
+-->
+<style>
+  :root { --bg:#ffffff; --fg:#111827; --muted:#4b5563; --accent:#2563eb; --line:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f172a; --fg:#e5e7eb; --muted:#9ca3af; --accent:#7da7ff; --line:#1f2937; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  .muted { color:var(--muted); }
+  .summary { background:rgba(37,99,235,.08); border-left:4px solid var(--accent); padding:12px 16px; border-radius:8px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Wedding Budget Privacy Policy</h1>
+<p class="muted">Effective December 15, 2026</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> you sign in with an account, and your wedding budget is stored in our
+  cloud database so the people you invite can open it on their own phones. We use it only to run the app.
+  The app shows ads from Google AdMob, which collects some device data as described below. You can delete
+  your account and the weddings you created inside the app at any time.</p>
+</div>
+
+<h2>Who we are</h2>
+<p>Wedding Budget ("the app") is published by the developer shown on its Google Play page ("we").
+For any privacy question, email <a href="mailto:maximumunlimiteds@gmail.com">maximumunlimiteds@gmail.com</a>.</p>
+
+<h2>What the app stores about you</h2>
+<ul>
+  <li><strong>Account.</strong> Your email address, your name (if you give one) and a sign-in password, handled by
+    Google Firebase Authentication. We never see your password in plain text. If you sign in with Google instead,
+    Google gives us your name, email address and the link to your profile picture; the app does not use the
+    picture.</li>
+  <li><strong>Sign-in security.</strong> Firebase Authentication also records your IP address and basic details about
+    your device and app when you sign up or sign in, to keep accounts secure and prevent abuse. Google keeps these IP
+    addresses for a few weeks.</li>
+  <li><strong>App installation ID.</strong> Google Firebase components in the app may create an identifier for this
+    installation of the app and send it to Google with basic device and app details. We don't use it to send you
+    messages, to track you or for ads.</li>
+  <li><strong>Your budget.</strong> For each wedding you create or join: its name, currency, total budget,
+    categories, names of the people who pay, and every cost you enter (category, vendor, estimated and actual
+    price, amount paid, due date, who paid, notes). Costs may include financial amounts you type in; the app never
+    connects to a bank or card.</li>
+  <li><strong>Sharing.</strong> Everyone who joins a wedding with its invite code (8 characters, valid for a limited
+    time) can read and edit that wedding's budget and can see the names of its members. If your account has no name,
+    the part of your email address before the @ is used as your name. Share the code only with people you trust.</li>
+  <li><strong>Where it is kept.</strong> In Google Cloud Firestore, a service run by Google, plus a copy
+    on your phone so the app works offline. Data is sent encrypted. Google may process it in countries other than
+    yours; Firebase Authentication runs in the United States.</li>
+  <li><strong>Kept on your phone.</strong> The wedding you last opened, your reminder choice and the payment
+    reminders themselves. Reminders are local notifications; we don't send them from a server.</li>
+  <li><strong>Android backup.</strong> If backup is on in your phone's settings, Android may copy the app's data on
+    your phone to your own Google account and restore it on a new phone. Google manages this backup under your account;
+    we can't read it. You can turn it off in your phone's settings.</li>
+  <li><strong>Files you import or export.</strong> A spreadsheet you pick to import is read on your phone. A file you
+    export is created on your phone and handed to the app you choose in the share sheet.</li>
+  <li><strong>No analytics.</strong> The app contains no analytics or crash-reporting service of its own.</li>
+</ul>
+
+<h2>Google AdMob</h2>
+<p>To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may collect and share with Google:</p>
+<ul>
+  <li>your IP address, which can be used to estimate your general location;</li>
+  <li>device identifiers, such as the advertising ID and app set ID;</li>
+  <li>interactions with the app and with ads (for example app launches and ad taps);</li>
+  <li>diagnostic information (for example app launch time and performance).</li>
+</ul>
+<p>It never receives your budget. Where the law requires it (for example in the EEA, the UK and some US states),
+the app asks for your choice before ads load, and you can change it later in
+<strong>Settings &rarr; Ad privacy settings</strong>. You can also reset or delete your advertising ID in your device
+settings. Learn how Google uses this data at
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2 id="delete-account">Deleting your account and data</h2>
+<p><strong>In the app:</strong> open <strong>Settings &rarr; Delete account</strong> (also on the first screen after
+sign-in, if you have no wedding yet), enter your password (or sign in with Google again) and confirm. This deletes:</p>
+<ul>
+  <li>every wedding you created, with all its costs, members and current invite code, <strong>for everyone who shares it</strong>;</li>
+  <li>your membership in weddings you only joined (the other members keep the budget, including
+    costs you added and any name typed into them);</li>
+  <li>your sign-in account, including your email address and name.</li>
+</ul>
+<p>It can't be undone. The data disappears from the app right away; Google can take up to about 180 days to
+remove it completely from its systems and backups.</p>
+<p><strong>Without the app:</strong> if you can't open the app (for example, it is uninstalled), email
+<a href="mailto:maximumunlimiteds@gmail.com">maximumunlimiteds@gmail.com</a> from the address you signed up with and ask us to delete
+your account; we will do so and confirm. Uninstalling the app alone does not delete your account.</p>
+<p>To leave one wedding without deleting your account, use <strong>Leave this wedding</strong> in that wedding's settings;
+the person who created a wedding can instead delete it there.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or US state laws), you may have rights to access, correct,
+delete or object to the use of personal data. You can correct your budget in the app and export it from the
+breakdown screen as CSV or Excel. For anything else, contact us at the address above.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update it here and change the date at the top.</p>
+</main>
+</body>
+</html>
