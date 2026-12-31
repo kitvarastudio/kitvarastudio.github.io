@@ -30,11 +30,13 @@
 <body>
 <main>
 <h1>Virtual Buttons Privacy Policy</h1>
-<p class="muted">Effective November 18, 2026</p>
+<p class="muted">Effective December 28, 2026</p>
 
 <div class="summary">
   <p><strong>In short:</strong> Virtual Buttons has no account and no server, so we never receive your data.
-  The Accessibility service only presses the buttons you tap; it does not read your screen or what you type.
+  The Accessibility service only presses the buttons you tap and shows the floating button; it does not read your screen or what you type.
+  Only if you turn on the Premium option "Hide in apps" does it also note which app is in front, to hide the floating button there; that stays in memory on your phone.
+  Only if you mark damaged spots of your screen with "Block ghost touches" does it also take the touches on those spots, to ignore them; nothing about them is saved or sent.
   Screen recordings and screenshots stay on your phone. The free version shows ads from Google AdMob,
   which collects some device data as described below.</p>
 </div>
@@ -46,18 +48,47 @@ For any privacy question, email <a href="mailto:maximumunlimiteds@gmail.com">max
 <h2>What stays on your phone</h2>
 <ul>
   <li><strong>Accessibility service.</strong> When you turn it on, the app uses it only to perform the button you tap
-    (Home, Back, Recent apps, notifications, Quick Settings, power menu, lock screen, screenshot) and to show the
-    floating button over other apps. It is set up so it cannot read window content, and it does not see what is on your
-    screen or what you type. Nothing is collected or shared through it.</li>
+    (Home, Back, Recent apps, notifications, Quick Settings, split screen on Android 9 to 11, power menu, lock screen, screenshot) and to show the
+    floating button or navigation bar, and short messages about your buttons and recordings, over other apps. It is set up so it cannot read window content, and it does not see what is on your
+    screen or what you type. Nothing is collected or shared through it.
+    <strong>Hide in apps (Premium).</strong> Only if you choose apps in Customize &rarr; Hide in apps, the service also listens
+    for window changes, and from each one it keeps only the package name of the app in front (not its content), in memory, to
+    hide the floating button or bar while one of your chosen apps is in front and show it again afterwards. That name is never
+    written to storage, uploaded or shared. With an empty list, the service does not listen for window changes. The list of
+    apps you chose is saved on your phone like your other settings.
+    <strong>Block ghost touches (Premium, or a free 10-minute try).</strong> Only if you mark spots of a damaged screen on the
+    Buttons page, the service lays an invisible window over each of them. It takes every touch on that spot, so no app gets it,
+    and does nothing with it: the app does not note that, when or where you touched. This is off while your phone is locked.
+    On the page where you mark the spots, each touch shows as a dot; the dots are kept in memory only and are gone when you
+    close the page. The place and size of the spots are saved on this phone only; they are not part of a backup.</li>
   <li><strong>Screen recordings</strong> start only after you confirm Android's screen-capture prompt, and a notification
-    with a Stop button shows while recording. Videos have no sound (the app does not use the microphone) and are saved on
+    with a Stop button shows while recording (on Android 13 and newer only if you allow the app's notifications). Videos have no sound unless you choose a Premium sound option: "Microphone", or "Phone sound" (Android 10 and newer:
+    the sound your apps and games play, through Android's own audio-capture feature; apps that block it are recorded
+    silent). Only then does the app ask for the microphone permission (Android requires it for both), and it captures
+    sound only while a recording runs (the recording notification says "Microphone on" or "Phone sound on"). The sound is
+    stored in the video only. Videos are saved on
     your phone: in Movies/Virtual Buttons on Android 10 and newer, or in the app's own folder on Android 9 (removed when you
     uninstall the app). The app never uploads them.</li>
   <li><strong>Screenshots</strong> are taken by Android itself and saved where Android saves your screenshots.</li>
   <li><strong>Notifications permission</strong> is used only for the recording notification with its Stop button.</li>
+  <li><strong>Modify system settings</strong> (only if you allow it) is used only to turn auto-rotate on or off when you
+    tap the Rotation lock button, and to change the screen brightness and auto brightness when you use the Brightness
+    button. With this permission, the app changes no other system setting. The Ring / Vibrate button needs no permission:
+    it turns your phone's ringer to vibrate, or back to ring, only when you use it.</li>
+  <li><strong>App shortcuts (Premium).</strong> To let you pick an app for the floating menu, a gesture or Hide in apps, and
+    to check a backup you restore, the app reads the list of apps on your phone that have a launcher icon. The list is shown only on your screen and is never uploaded or shared;
+    only the apps you choose are saved, on your phone. Tapping a shortcut just opens that app. Settings shortcuts only
+    open Android's Wi-Fi, Bluetooth, Display or Sound settings page; the app does not read or change those settings. The flashlight button
+    switches the camera torch and does not use the camera or take pictures. The Camera button only opens your phone's own
+    camera app and the Voice assistant button only opens your phone's own assistant app: Virtual Buttons has no camera
+    permission and does not use the camera or the microphone for these buttons. The Mute button only turns media sound
+    off and on.</li>
   <li><strong>Settings</strong> (floating button layout, size, colour and position, whether you accepted the
     accessibility notice, whether Premium is unlocked, and the days the buttons were used, so the app can ask for a
     rating at a good moment) are saved in the app's private storage on your phone.</li>
+  <li><strong>Backup and restore (Premium).</strong> "Share backup" turns your profiles, layout, look, gestures, recording
+    quality and chosen app names into text and opens Android's share sheet. Nothing is sent unless you pick an app there,
+    and the text holds no purchase, consent or personal data. Restore reads text you paste into the app.</li>
   <li><strong>Backups.</strong> If Android backup is turned on, Android may include these settings in your own Google
     backup so they come back on a new phone. We cannot access that backup.</li>
 </ul>

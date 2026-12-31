@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoonmark Privacy Policy</title>
+<!--
+  DRAFT for P1 (M7, 2026-12-23). Before publishing:
+  1. set the effective date to the day it goes online;
+  2. have the paragraph on US state health-data laws checked (Q9).
+  Public address: https://kitvarastudio.github.io/privacy/caloriediary.html
+  (PRIVACY_URL in ui/settings/SettingsScreen.kt and Play Console must match it).
+  Every statement was checked against the code on 2026-12-23. Update it before shipping a build that changes one.
+-->
+<style>
+  :root { --bg:#ffffff; --fg:#2a1f24; --muted:#6d5f65; --accent:#8a1f4f; --line:#e9e1dc; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1a1416; --fg:#f5eeea; --muted:#c3b5b0; --accent:#f0a8c4; --line:#43363b; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  .muted { color:var(--muted); }
+  .summary { border-left:4px solid var(--accent); padding:4px 16px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Spoonmark Privacy Policy</h1>
+<p class="muted">Effective December 30, 2026</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> your food, weight, exercise and goals are kept on your phone. There is no account and
+  no server of ours that holds them. The app talks to Open Food Facts when you look up a product, and to Google for ads,
+  purchases and the barcode scanner. Ads are never based on what is in your diary.</p>
+</div>
+
+<h2>Who we are</h2>
+<p>Spoonmark ("the app") is published by the developer shown on its Google Play page ("we"). Questions about privacy:
+<a href="mailto:kitvarastudio@gmail.com">kitvarastudio@gmail.com</a>.</p>
+
+<h2>What stays on your phone</h2>
+<ul>
+  <li><strong>Your answers in set-up:</strong> sex, birth year, height, weight, goal weight and activity.</li>
+  <li><strong>Your diary:</strong> foods, meals, recipes, exercise, weigh-ins with their notes, and goals.</li>
+  <li><strong>Your searches, favorites, reminders and settings.</strong></li>
+</ul>
+<p>The app uses these to work out your target and show your diary and reports. We never receive them.</p>
+
+<h2>Backup and files you export</h2>
+<ul>
+  <li><strong>Android backup.</strong> If backup is on in your phone's settings, Android keeps a copy of your diary and
+  settings in your own Google account, and can move them to a new phone. Google handles this copy under its own terms; we
+  cannot see it. You can turn backup off in your phone's settings.</li>
+  <li><strong>Backup, CSV and PDF files</strong> are made only when you ask, and go where you save or share them. Anyone
+  who has such a file can read it.</li>
+</ul>
+
+<h2>Looking up products: Open Food Facts</h2>
+<p>When you scan or type a barcode that is not on your phone yet, tap the online search, or pick a product it found, the app asks
+<a href="https://world.openfoodfacts.org/">Open Food Facts</a>, a free public food database. It sends:</p>
+<ul>
+  <li>the barcode, or the words you searched for and the food countries you chose in Settings;</li>
+  <li>the app's name, its version and our contact address.</li>
+</ul>
+<p>As with any website, Open Food Facts also sees your IP address. It does not receive your name, your diary, your weight or
+your goals. A code you scan without a connection is saved and looked up when you are online again. Open Food Facts has its own
+<a href="https://world.openfoodfacts.org/privacy">privacy policy</a>. Searching the foods built into the app sends nothing.</p>
+
+<h2>Ads: Google AdMob</h2>
+<p>The free version shows banner ads on the Diary, Progress and Me tabs, and lets you watch an ad to unlock some extras. The
+app asks Google for <strong>non-personalized ads in every country</strong>, and an ad request carries nothing from your diary.
+Google's ad software still collects and shares, for advertising, analytics and fraud prevention:</p>
+<ul>
+  <li>your IP address, from which a general location can be estimated;</li>
+  <li>device identifiers, such as the Android advertising ID;</li>
+  <li>how you use the app and the ads, such as app launches, taps and views;</li>
+  <li>diagnostics, such as crash logs and performance.</li>
+</ul>
+<p>Google explains this in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from
+apps that use its services</a> and in its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+<p><strong>Your choices.</strong> Where the law asks for it, a consent form comes first, and you can change your answer in
+<strong>Settings &rarr; Ad privacy choices</strong>. You can delete the advertising ID in your phone's settings. With Pro the
+app requests no ads.</p>
+
+<h2>Barcode scanner: Google ML Kit</h2>
+<p>The app asks for the camera when you open the scanner. Pictures are read on your phone; they are not saved and not sent.
+Google's ML Kit software sends Google information about the device and app, an identifier for this installation, and figures on
+performance, use and errors, for diagnostics and usage analytics. You can type the code instead and leave the camera off.</p>
+
+<h2>Purchases and reviews: Google Play</h2>
+<p>Pro is sold by Google Play, which handles the payment; we never see your payment details. The app asks Play whether you own
+Pro and keeps the answer on your phone. Now and then the app may ask Play to show its own rating window; what you write there
+goes to Google Play.</p>
+
+<h2>A switch file on our site</h2>
+<p>If you see ads, the app reads one small public file from our website, which lets us turn ads off if something goes wrong. The
+request says nothing about you or your diary. The site is hosted by GitHub, which sees your IP address as any web host does.</p>
+
+<h2>Security</h2>
+<p>Your diary is in the app's private storage, which other apps cannot read. Everything the app sends goes over an encrypted
+connection.</p>
+
+<h2>How long data is kept, and deleting it</h2>
+<ul>
+  <li>Your diary stays on your phone until you delete it. <strong>Settings &rarr; Erase all data</strong> removes all of it, and
+  so does uninstalling the app.</li>
+  <li>The copy Android keeps in your Google account is replaced at its next backup. You can delete it in your Google account's
+  backup settings.</li>
+  <li>We hold no data about you, so there is nothing for us to delete. For what Google holds, use your
+  <a href="https://myaccount.google.com/">Google account</a> and your phone's ad settings.</li>
+</ul>
+
+<h2>Adults only</h2>
+<p>The app is for people of 18 and over, and set-up stops for anyone younger.</p>
+
+<h2>Not medical advice</h2>
+<p>The app gives general estimates. It is not a medical device. Talk to a doctor or another healthcare professional about your
+own needs.</p>
+
+<h2>Changes</h2>
+<p>If the app starts handling data in another way, we update this page before that version comes out and change the date at the
+top. Questions: <a href="mailto:kitvarastudio@gmail.com">kitvarastudio@gmail.com</a>.</p>
+</main>
+</body>
+</html>

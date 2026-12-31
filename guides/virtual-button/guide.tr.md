@@ -47,7 +47,7 @@ Bir tuş çalışmazsa uygulama **Action unavailable** mesajını gösterir. **S
 3. Android sorduğunda ekran yakalamaya izin verin.
 4. Kaydı bildiriminden durdurun.
 
-Video, telefonunuzdaki Movies klasörüne kaydedilir. Videoda ses yoktur.
+Video, telefonunuzdaki Movies klasörüne kaydedilir. Ücretsiz kayıtlarda ses yoktur. Premium ile mikrofon sesini ekleyebilirsiniz.
 
 ## Yüzen tuşu kullanma
 
@@ -92,7 +92,7 @@ Tek seferlik bir satın alımdır, abonelik değildir.
 Evet. Ekranı kapatmak için **Lock screen** tuşuna, telefonu kapatmak, yeniden başlatmak veya acil arama yapmak için **Power menu** tuşuna dokunun.
 
 **Ekran kayıtlarında ses var mı?**
-Hayır. Ekran kayıtları yalnızca videodur.
+Ücretsiz kayıtlar yalnızca videodur. Premium ile mikrofon sesini açabilirsiniz. Mikrofon yalnızca kayıt sırasında kullanılır.
 
 **Uygulama neden Erişilebilirlik hizmetine ihtiyaç duyar?**
 Bu hizmeti yalnızca dokunduğunuz tuşlara basmak ve yüzen tuşu göstermek için kullanır. Ekranınızı veya yazdıklarınızı okumaz.

@@ -104,10 +104,10 @@ It is a one-time purchase, not a subscription.
 Yes. Tap **Lock screen** to turn the screen off, or **Power menu** to power off, restart or make an emergency call.
 
 **Do screen recordings have sound?**
-Free recordings are video only. With Premium, you can turn on **Record microphone sound**. Sound from other apps is not recorded.
+Free recordings are video only. With Premium, you can turn on **Record microphone sound**. Sound from other apps is recorded only if your version offers **Phone sound** and you choose it.
 
 **Why does the app need the Accessibility service?**
-It uses it only to press the buttons you tap and to show the floating button. It does not read your screen or what you type.
+It uses it only to press the buttons you tap and to show the floating button. If your version has **Hide in apps** and you turn it on, it also notes which app is in front, to hide the button there. It does not read your screen or what you type.
 
 **Does it need the internet or an account?**
 No. The buttons work offline and there is no account. The free version shows ads.

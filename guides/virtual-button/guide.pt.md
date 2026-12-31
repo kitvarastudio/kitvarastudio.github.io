@@ -47,7 +47,7 @@ Se um botão não funcionar, o app mostra **Action unavailable**. Confira se os 
 3. Permita a captura de tela quando o Android pedir.
 4. Pare a gravação pela notificação dela.
 
-O vídeo é salvo na pasta Movies do seu celular. Ele não tem som.
+O vídeo é salvo na pasta Movies do seu celular. As gravações gratuitas não têm som. Com o Premium, você pode adicionar o som do microfone.
 
 ## Usar o botão flutuante
 
@@ -92,7 +92,7 @@ O Premium remove os anúncios. Ele também permite escolher e reordenar os botõ
 Sim. Toque em **Lock screen** para apagar a tela, ou em **Power menu** para desligar, reiniciar ou fazer uma chamada de emergência.
 
 **As gravações de tela têm som?**
-Não. As gravações de tela têm só vídeo.
+As gravações gratuitas têm só vídeo. Com o Premium, você pode ativar o som do microfone, que é usado só durante a gravação.
 
 **Por que o app precisa do serviço de Acessibilidade?**
 Ele o usa só para apertar os botões em que você toca e para mostrar o botão flutuante. Ele não lê a sua tela nem o que você digita.

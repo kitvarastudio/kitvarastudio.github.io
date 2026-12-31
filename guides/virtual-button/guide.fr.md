@@ -47,7 +47,7 @@ Si un bouton ne fonctionne pas, l'application affiche **Action unavailable**. V�
 3. Autorisez la capture d'écran quand Android le demande.
 4. Arrêtez l'enregistrement depuis sa notification.
 
-La vidéo est enregistrée dans le dossier Movies de votre téléphone. Elle n'a pas de son.
+La vidéo est enregistrée dans le dossier Movies de votre téléphone. Les enregistrements gratuits n'ont pas de son. Avec Premium, vous pouvez ajouter le son du micro.
 
 ## Utiliser le bouton flottant
 
@@ -92,7 +92,7 @@ C'est un achat unique, pas un abonnement.
 Oui. Touchez **Lock screen** pour éteindre l'écran, ou **Power menu** pour éteindre le téléphone, le redémarrer ou passer un appel d'urgence.
 
 **Les enregistrements d'écran ont-ils du son ?**
-Non. Les enregistrements d'écran sont uniquement en vidéo.
+Les enregistrements gratuits sont uniquement en vidéo. Avec Premium, vous pouvez activer le son du micro, qui n'est utilisé que pendant l'enregistrement.
 
 **Pourquoi l'application a-t-elle besoin du service d'accessibilité ?**
 Elle l'utilise uniquement pour appuyer sur les boutons que vous touchez et pour afficher le bouton flottant. Elle ne lit ni votre écran ni ce que vous saisissez.

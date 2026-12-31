@@ -47,7 +47,7 @@ Nếu một nút không hoạt động, ứng dụng sẽ hiện **Action unavai
 3. Cho phép ghi màn hình khi Android hỏi.
 4. Dừng quay từ thông báo của bản ghi.
 
-Video được lưu trong thư mục Movies trên điện thoại. Video không có âm thanh.
+Video được lưu trong thư mục Movies trên điện thoại. Bản ghi miễn phí không có âm thanh. Với Premium, bạn có thể thêm âm thanh từ micrô.
 
 ## Dùng nút nổi
 
@@ -92,7 +92,7 @@ Premium loại bỏ quảng cáo. Gói này cũng cho phép bạn chọn và s�
 Được. Chạm **Lock screen** để tắt màn hình, hoặc **Power menu** để tắt nguồn, khởi động lại hay gọi khẩn cấp.
 
 **Video quay màn hình có âm thanh không?**
-Không. Video quay màn hình chỉ có hình, không có tiếng.
+Bản ghi miễn phí chỉ có hình. Với Premium, bạn có thể bật âm thanh từ micrô. Micrô chỉ được dùng trong khi quay.
 
 **Vì sao ứng dụng cần dịch vụ Hỗ trợ tiếp cận?**
 Ứng dụng chỉ dùng dịch vụ này để bấm các nút bạn chạm và hiển thị nút nổi. Ứng dụng không đọc nội dung màn hình hay những gì bạn gõ.

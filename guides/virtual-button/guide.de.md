@@ -47,7 +47,7 @@ Wenn eine Taste nicht funktioniert, zeigt die App **Action unavailable** an. Pr�
 3. Erlaube die Bildschirmaufnahme, wenn Android danach fragt.
 4. Beende die Aufnahme über ihre Benachrichtigung.
 
-Das Video wird im Ordner „Movies“ auf deinem Handy gespeichert. Es hat keinen Ton.
+Das Video wird im Ordner „Movies“ auf deinem Handy gespeichert. Kostenlose Aufnahmen haben keinen Ton. Mit Premium kannst du den Ton des Mikrofons hinzufügen.
 
 ## Die schwebende Taste nutzen
 
@@ -92,7 +92,7 @@ Es ist ein einmaliger Kauf, kein Abo.
 Ja. Tippe auf **Lock screen**, um den Bildschirm auszuschalten, oder auf **Power menu**, um das Handy auszuschalten, neu zu starten oder einen Notruf zu tätigen.
 
 **Haben Bildschirmaufnahmen Ton?**
-Nein. Bildschirmaufnahmen enthalten nur Video.
+Kostenlose Aufnahmen enthalten nur Video. Mit Premium kannst du den Mikrofonton einschalten. Das Mikrofon wird nur während der Aufnahme genutzt.
 
 **Warum braucht die App den Bedienungshilfen-Dienst?**
 Die App nutzt ihn nur, um die Tasten zu drücken, die du antippst, und um die schwebende Taste anzuzeigen. Sie liest weder deinen Bildschirm noch deine Eingaben.

@@ -47,7 +47,7 @@ Werkt een knop niet, dan toont de app **Action unavailable**. Controleer of beid
 3. Geef toestemming voor schermopname als Android erom vraagt.
 4. Stop de opname via de melding.
 
-De video wordt opgeslagen in de map Movies op je telefoon. Er zit geen geluid in.
+De video wordt opgeslagen in de map Movies op je telefoon. Gratis opnames hebben geen geluid. Met Premium kun je microfoongeluid toevoegen.
 
 ## De zwevende knop gebruiken
 
@@ -92,7 +92,7 @@ Het is een eenmalige aankoop, geen abonnement.
 Ja. Tik op **Lock screen** om het scherm uit te zetten, of op **Power menu** om uit te schakelen, opnieuw op te starten of een noodoproep te doen.
 
 **Hebben schermopnames geluid?**
-Nee. Schermopnames zijn alleen beeld.
+Gratis opnames zijn alleen beeld. Met Premium kun je microfoongeluid aanzetten. De microfoon wordt alleen tijdens het opnemen gebruikt.
 
 **Waarom heeft de app de toegankelijkheidsservice nodig?**
 De app gebruikt die alleen om de knoppen in te drukken waarop je tikt en om de zwevende knop te tonen. Ze leest je scherm of wat je typt niet.

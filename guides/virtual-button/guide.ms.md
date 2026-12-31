@@ -47,7 +47,7 @@ Jika sesuatu butang tidak berfungsi, aplikasi memaparkan **Action unavailable**.
 3. Benarkan tangkapan skrin apabila Android bertanya.
 4. Hentikan rakaman daripada pemberitahuannya.
 
-Video disimpan dalam folder Movies di telefon anda. Video ini tiada bunyi.
+Video disimpan dalam folder Movies di telefon anda. Rakaman percuma tiada bunyi. Dengan Premium, anda boleh menambah bunyi mikrofon.
 
 ## Gunakan butang terapung
 
@@ -92,7 +92,7 @@ Ini pembelian sekali sahaja, bukan langganan.
 Boleh. Ketik **Lock screen** untuk mematikan skrin, atau **Power menu** untuk mematikan telefon, memulakan semula atau membuat panggilan kecemasan.
 
 **Adakah rakaman skrin ada bunyi?**
-Tidak. Rakaman skrin hanya video.
+Rakaman percuma hanya video. Dengan Premium, anda boleh menghidupkan bunyi mikrofon. Mikrofon digunakan hanya semasa merakam.
 
 **Mengapa aplikasi memerlukan perkhidmatan Kebolehcapaian?**
 Aplikasi menggunakannya hanya untuk menekan butang yang anda ketik dan untuk memaparkan butang terapung. Ia tidak membaca skrin anda atau apa yang anda taip.

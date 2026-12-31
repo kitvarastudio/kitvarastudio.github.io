@@ -47,7 +47,7 @@ Se un tasto non funziona, l'app mostra **Action unavailable**. Controlla che ent
 3. Consenti l'acquisizione dello schermo quando Android lo chiede.
 4. Ferma la registrazione dalla sua notifica.
 
-Il video viene salvato nella cartella Movies del telefono. Non ha audio.
+Il video viene salvato nella cartella Movies del telefono. Le registrazioni gratuite non hanno audio. Con Premium puoi aggiungere l'audio del microfono.
 
 ## Usare il pulsante flottante
 
@@ -92,7 +92,7 @@ Premium elimina la pubblicità. Ti permette anche di scegliere e riordinare i ta
 Sì. Tocca **Lock screen** per spegnere lo schermo, oppure **Power menu** per spegnere, riavviare o fare una chiamata di emergenza.
 
 **Le registrazioni dello schermo hanno l'audio?**
-No. Le registrazioni dello schermo sono solo video.
+Le registrazioni gratuite sono solo video. Con Premium puoi attivare l'audio del microfono, che viene usato solo durante la registrazione.
 
 **Perché l'app ha bisogno del servizio di accessibilità?**
 Lo usa solo per premere i tasti che tocchi e per mostrare il pulsante flottante. Non legge lo schermo né quello che scrivi.

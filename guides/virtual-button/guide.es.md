@@ -47,7 +47,7 @@ Si un botón no funciona, la app muestra **Action unavailable**. Comprueba que l
 3. Permite la captura de pantalla cuando Android lo pida.
 4. Detén la grabación desde su notificación.
 
-El vídeo se guarda en la carpeta Movies del teléfono. No tiene sonido.
+El vídeo se guarda en la carpeta Movies del teléfono. Las grabaciones gratuitas no tienen sonido. Con Premium puedes añadir el sonido del micrófono.
 
 ## Usar el botón flotante
 
@@ -92,7 +92,7 @@ Es un pago único, no una suscripción.
 Sí. Toca **Lock screen** para apagar la pantalla, o **Power menu** para apagar, reiniciar o hacer una llamada de emergencia.
 
 **¿Las grabaciones de pantalla tienen sonido?**
-No. Las grabaciones de pantalla son solo vídeo.
+Las grabaciones gratuitas son solo vídeo. Con Premium puedes activar el sonido del micrófono, que solo se usa mientras grabas.
 
 **¿Por qué necesita la app el servicio de accesibilidad?**
 Solo lo usa para pulsar los botones que tocas y para mostrar el botón flotante. No lee tu pantalla ni lo que escribes.

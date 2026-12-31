@@ -47,7 +47,7 @@ Kung hindi gumana ang isang button, lalabas sa app ang **Action unavailable**. T
 3. Payagan ang screen capture kapag nagtanong ang Android.
 4. Itigil ang recording mula sa notification nito.
 
-Sine-save ang video sa Movies folder ng phone mo. Walang tunog ito.
+Sine-save ang video sa Movies folder ng phone mo. Walang tunog ang mga libreng recording. Sa Premium, puwede mong idagdag ang tunog ng mikropono.
 
 ## Gamitin ang lumulutang na button
 
@@ -92,7 +92,7 @@ Isang beses lang ang bayad, hindi ito subscription.
 Oo. I-tap ang **Lock screen** para patayin ang screen, o ang **Power menu** para mag-power off, mag-restart o tumawag sa emergency.
 
 **May tunog ba ang mga screen recording?**
-Wala. Video lang ang mga screen recording.
+Video lang ang mga libreng recording. Sa Premium, puwede mong i-on ang tunog ng mikropono. Ginagamit lang ang mikropono habang nagre-record.
 
 **Bakit kailangan ng app ang Accessibility service?**
 Ginagamit lang nito iyon para pindutin ang mga button na tina-tap mo at para ipakita ang lumulutang na button. Hindi nito binabasa ang screen mo o ang tina-type mo.

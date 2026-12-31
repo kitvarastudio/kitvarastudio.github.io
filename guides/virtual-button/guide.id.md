@@ -47,7 +47,7 @@ Jika sebuah tombol tidak berfungsi, aplikasi menampilkan **Action unavailable**.
 3. Izinkan perekaman layar saat Android meminta.
 4. Hentikan rekaman dari notifikasinya.
 
-Video disimpan di folder Movies di HP Anda. Video ini tidak ada suaranya.
+Video disimpan di folder Movies di HP Anda. Rekaman gratis tidak ada suaranya. Dengan Premium, Anda bisa menambahkan suara mikrofon.
 
 ## Menggunakan tombol melayang
 
@@ -92,7 +92,7 @@ Pembeliannya sekali bayar, bukan langganan.
 Bisa. Ketuk **Lock screen** untuk mematikan layar, atau **Power menu** untuk mematikan HP, memulai ulang, atau melakukan panggilan darurat.
 
 **Apakah rekaman layar ada suaranya?**
-Tidak. Rekaman layar hanya berupa video.
+Rekaman gratis hanya berupa video. Dengan Premium, Anda bisa mengaktifkan suara mikrofon. Mikrofon hanya dipakai selama merekam.
 
 **Mengapa aplikasi ini membutuhkan layanan Aksesibilitas?**
 Aplikasi hanya memakainya untuk menekan tombol yang Anda ketuk dan menampilkan tombol melayang. Aplikasi tidak membaca layar atau apa yang Anda ketik.
